@@ -1,0 +1,4894 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-29T11:06:28Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 501857952,
+      "lat": 49.8397118,
+      "lon": 24.02118,
+      "tags": {
+        "historic": "memorial",
+        "inscription": "ІВАН ФРАНКО",
+        "memorial": "statue",
+        "name": "Іванові Франку",
+        "name:de": "Iwan Franko",
+        "name:en": "Ivan Franko",
+        "name:es": "Monumento a Iván Frankó",
+        "name:pl": "Iwan Franko",
+        "name:uk": "Іванові Франку",
+        "wheelchair": "yes",
+        "wikidata": "Q12138323",
+        "wikipedia": "uk:Пам'ятник Іванові Франку (Львів)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 503932854,
+      "lat": 49.8410059,
+      "lon": 24.0282772,
+      "tags": {
+        "architect": "Юрій Диба, Юрій Хромей",
+        "historic": "memorial",
+        "image": "https://photos.app.goo.gl/qZg5AECV4gYoYpGJ8",
+        "memorial": "statue",
+        "name": "Тарасові Шевченку",
+        "name:de": "Taras Schewtschenko",
+        "name:en": "Taras Shevchenko",
+        "name:es": "Monumento a Taras Shevchenko",
+        "name:pl": "Taras Szewczenko",
+        "name:uk": "Тарасові Шевченку",
+        "source": "survey",
+        "start_date": "24.08.1992",
+        "wheelchair": "no",
+        "wikidata": "Q4343370",
+        "wikipedia": "uk:Пам'ятник Тарасові Шевченку (Львів)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 503932869,
+      "lat": 49.8394822,
+      "lon": 24.0300402,
+      "tags": {
+        "historic": "memorial",
+        "inscription": "ADAM MICKIEWICZ",
+        "memorial": "sculpture",
+        "name": "Адамові Міцкевичу",
+        "name:be": "Адам Міцкевіч",
+        "name:en": "Adam Mickiewicz",
+        "name:pl": "pomnik Adama Mickiewicza we Lwowie",
+        "name:uk": "Адамові Міцкевичу",
+        "wheelchair": "no",
+        "wikidata": "Q348387",
+        "wikipedia": "uk:Пам'ятник Адамові Міцкевичу (Львів)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 512698061,
+      "lat": 49.8416456,
+      "lon": 24.0225074,
+      "tags": {
+        "historic": "memorial",
+        "memorial": "statue",
+        "name": "Св. Юрію Змієборцю",
+        "name:pl": "św. Jerzy Zwycięzca",
+        "name:uk": "Св. Юрію Змієборцю"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1303794692,
+      "lat": 49.8519671,
+      "lon": 24.0163694,
+      "tags": {
+        "historic": "memorial",
+        "inscription": "Громадянам Львівщини, полеглим у війні в Афганістані 1979-1989рр.",
+        "inscription:en": "To the citizens of Lviv region, who died during Afghanistan war 1979-1989",
+        "inscription:uk": "Громадянам Львівщини, полеглим у війні в Афганістані 1979-1989рр.",
+        "name": "Воїнам, полеглим в Афганістані",
+        "name:uk": "Воїнам, полеглим в Афганістані"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1447930314,
+      "lat": 49.8302549,
+      "lon": 24.0584877,
+      "tags": {
+        "historic": "memorial",
+        "name": "Пам'ятник французам",
+        "name:pl": "Pomnik Francuzów",
+        "name:uk": "Пам'ятник французам"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1447930315,
+      "lat": 49.8305536,
+      "lon": 24.0576742,
+      "tags": {
+        "historic": "memorial",
+        "name": "Пам'ятник американським авіаторам",
+        "name:pl": "Pomnik Lotników Amerykanskich",
+        "name:uk": "Пам'ятник американським авіаторам"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1556135868,
+      "lat": 49.8380226,
+      "lon": 24.0318456,
+      "tags": {
+        "historic": "memorial",
+        "memorial": "statue",
+        "name": "Володимирові Івасюку",
+        "name:en": "Volodymyr Ivasyuk",
+        "name:uk": "Володимирові Івасюку",
+        "wheelchair": "yes",
+        "wikidata": "Q12138353",
+        "wikipedia": "uk:Пам'ятник Володимирові Івасюку (Львів)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1611715138,
+      "lat": 49.8394773,
+      "lon": 24.0325397,
+      "tags": {
+        "historic": "memorial",
+        "memorial": "statue",
+        "name": "Король Данило",
+        "name:be": "Даніла Галіцкі",
+        "name:de": "Daniel von Galizien",
+        "name:en": "Daniel I of Galicia",
+        "name:pl": "Daniel Halicki",
+        "name:uk": "Король Данило",
+        "subject:wikidata": "Q58607",
+        "subject:wikipedia": "uk:Данило Галицький",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1611715143,
+      "lat": 49.8354847,
+      "lon": 24.0319567,
+      "tags": {
+        "historic": "memorial",
+        "inscription": "МИХАЙЛО ГРУШЕВСЬКИЙ",
+        "memorial": "statue",
+        "name": "Михайлові Грушевському",
+        "name:de": "Mychajlo Hruschewskyj",
+        "name:et": "Mõhhailo Hruševski monument",
+        "name:uk": "Михайлові Грушевському",
+        "wheelchair": "yes",
+        "wikidata": "Q28703701",
+        "wikipedia": "uk:Пам'ятник Михайлові Грушевському (Львів)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1628406129,
+      "lat": 49.839383,
+      "lon": 24.0341804,
+      "tags": {
+        "historic": "monument",
+        "name": "Святому Янові з Дуклі",
+        "name:be": "Святы Ян з Дуклі",
+        "name:de": "Johannes von Dukla",
+        "name:en": "John of Dukla",
+        "name:pl": "Jan z Dukli",
+        "name:uk": "Святому Янові з Дуклі",
+        "wikipedia": "uk:Костел і монастир бернардинів (Львів)#Колона"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1630048641,
+      "lat": 49.8426393,
+      "lon": 24.0347581,
+      "tags": {
+        "historic": "memorial",
+        "image": "https://photos.app.goo.gl/un9KiJxRfdKASpLcA",
+        "memorial": "statue",
+        "name": "Іванові Федоровичу",
+        "name:be": "Іван Федаровіч",
+        "name:de": "Iwan-Fjodorow-Denkmal",
+        "name:pl": "Iwan Fedorowicz",
+        "name:uk": "Іванові Федорову",
+        "wheelchair": "yes",
+        "wikidata": "Q12138319",
+        "wikipedia": "uk:Пам'ятник Іванові Федорову (Львів)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1725218123,
+      "lat": 49.8201808,
+      "lon": 24.0245236,
+      "tags": {
+        "description": "пам'ятний знак",
+        "historic": "memorial",
+        "memorial": "statue",
+        "name": "«Львів - батьківщина українського футболу»",
+        "name:uk": "«Львів - батьківщина українського футболу»"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1727892429,
+      "lat": 49.8365213,
+      "lon": 24.0227817,
+      "tags": {
+        "historic": "memorial",
+        "memorial": "statue",
+        "name": "Маркіяну Шашкевичу",
+        "name:be": "Маркіян Шашкевіч",
+        "name:uk": "Маркіяну Шашкевичу"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1737033419,
+      "lat": 49.8412785,
+      "lon": 24.0293416,
+      "tags": {
+        "historic": "memorial",
+        "memorial": "bust",
+        "name": "Івану Підкові",
+        "name:de": "Ioan Potcoavă",
+        "name:en": "Ioan Potcoavă",
+        "name:pl": "Jan Podkowa",
+        "name:uk": "Івану Підкові"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1746092679,
+      "lat": 49.8337321,
+      "lon": 24.0146183,
+      "tags": {
+        "historic": "memorial",
+        "memorial": "plaque",
+        "name": "Іван Франко",
+        "name:uk": "Іван Франко"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1759066793,
+      "lat": 49.8366217,
+      "lon": 24.0194919,
+      "tags": {
+        "historic": "memorial",
+        "inscription": "В цьому будинку жив з 1878 до 1879 року великий український письменник, учений та громадський діяч Іван Якович Франко.",
+        "memorial": "plaque",
+        "name": "Івану Франку",
+        "name:uk": "Івану Франку"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1786569124,
+      "lat": 49.8288201,
+      "lon": 24.0217145,
+      "tags": {
+        "historic": "memorial",
+        "name": "Богдану Хмельницькому",
+        "name:en": "Monument to Bohdan Khmelnytskyi",
+        "name:es": "Monumento a Bogdán Jmelnitski",
+        "name:uk": "Богдану Хмельницькому"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1788444687,
+      "lat": 49.8391103,
+      "lon": 24.0467324,
+      "tags": {
+        "historic": "memorial",
+        "memorial": "bust",
+        "name": "Мар'ян Панчишин",
+        "name:en": "Marian Panchyshyn",
+        "name:pl": "Marian Panczyszyn",
+        "name:uk": "Мар'ян Панчишин"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1790283147,
+      "lat": 49.8274273,
+      "lon": 24.0337064,
+      "tags": {
+        "historic": "memorial",
+        "memorial": "statue",
+        "name": "Івану Трушу",
+        "name:pl": "Iwan Trusz",
+        "name:uk": "Івану Трушу"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1819301939,
+      "lat": 49.84279,
+      "lon": 24.0397991,
+      "tags": {
+        "historic": "monument",
+        "name": "Пам'ятник на честь 125-річчя товариства \"Просвіта\"",
+        "name:pl": "Pomnik ku czci 125-lecia Towarzystwa „Proswita”",
+        "name:uk": "Пам'ятник на честь 125-річчя товариства \"Просвіта\"",
+        "wikidata": "Q122278400",
+        "wikimedia_commons": "File:Proswita_Lviv004.JPG"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1822639693,
+      "lat": 49.8424676,
+      "lon": 24.0216655,
+      "tags": {
+        "name": "Коралі",
+        "name:uk": "Коралі",
+        "tourism": "gallery"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1906721293,
+      "lat": 49.8464672,
+      "lon": 24.0357471,
+      "tags": {
+        "name": "Нижній оглядовий майданчик",
+        "name:ru": "Нижняя смотровая площадка",
+        "name:uk": "Нижній оглядовий майданчик",
+        "tourism": "viewpoint"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1920589114,
+      "lat": 49.8355333,
+      "lon": 24.0478034,
+      "tags": {
+        "historic": "memorial",
+        "memorial": "war_memorial",
+        "name": "1941-1945 Безсмертній доблесті лікарів",
+        "name:tr": "Anıt",
+        "name:uk": "1941-1945 Безсмертній доблесті лікарів"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1923947772,
+      "lat": 49.8417894,
+      "lon": 24.0284741,
+      "tags": {
+        "historic": "memorial",
+        "memorial": "sculpture",
+        "name": "Львівським броварям",
+        "name:be": "Львоўскім браварам",
+        "name:de": "Denkmal für Lemberger Bierbrauer",
+        "name:pl": "Browary Lwowskie",
+        "name:uk": "Львівським броварям",
+        "start_date": "2011-05-09",
+        "wheelchair": "yes",
+        "wikidata": "Q12138477",
+        "wikipedia": "uk:Пам'ятник львівським броварям"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1934365923,
+      "lat": 49.8483097,
+      "lon": 24.0316428,
+      "tags": {
+        "historic": "monument",
+        "image": "https://photos.app.goo.gl/UxkcacXk2FJaPxi37",
+        "mapillary": "370018631007931",
+        "name": "Грот",
+        "name:uk": "Грот"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1934365928,
+      "lat": 49.8486724,
+      "lon": 24.0349793,
+      "tags": {
+        "historic": "memorial",
+        "material": "stone",
+        "memorial": "stele",
+        "name": "Пам'ятний знак на честь Кривоноса",
+        "name:pl": "pomnik Maksyma Krzywonosa",
+        "name:uk": "Пам'ятний знак на честь Кривоноса"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1940071553,
+      "lat": 49.8411269,
+      "lon": 24.0361074,
+      "tags": {
+        "historic": "memorial",
+        "memorial": "statue",
+        "name": "В'ячеславу Чорноволу",
+        "name:pl": "Rebernia",
+        "name:uk": "В'ячеславу Чорноволу",
+        "subject:wikidata": "Q2084848",
+        "subject:wikipedia": "uk:Чорновіл В'ячеслав Максимович"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1963239153,
+      "lat": 49.840274,
+      "lon": 24.0359918,
+      "tags": {
+        "amenity": "clock",
+        "display": "analog",
+        "name": "Квітковий годинник",
+        "name:uk": "Квітковий годинник",
+        "support": "ground",
+        "tourism": "attraction",
+        "visibility": "area"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1971623199,
+      "lat": 49.8262598,
+      "lon": 24.0292433,
+      "tags": {
+        "historic": "memorial",
+        "name": "Яну Кілінському",
+        "name:en": "Jan Kiliński",
+        "name:uk": "Яну Кілінському"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1992110909,
+      "lat": 49.8304508,
+      "lon": 24.05679,
+      "tags": {
+        "historic": "memorial",
+        "name": "Меморіал воїнів Української Галицької Армії"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1992436326,
+      "lat": 49.8303855,
+      "lon": 24.055891,
+      "tags": {
+        "historic": "memorial",
+        "name": "1-ша дивізія «Галичина»",
+        "name:pl": "I Dywizja \"Galicja\"",
+        "name:uk": "1-ша дивізія «Галичина»"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2101689499,
+      "lat": 49.8350898,
+      "lon": 24.0187699,
+      "tags": {
+        "historic": "memorial",
+        "inscription": "ЖЕРТВАМ КОМУНІСТИЧНИХ ЗЛОЧИНІВ",
+        "name": "Пам'ятник жертвам комуністичних злочинів",
+        "name:be": "Помнік ахвярам камуністычных злачынстваў",
+        "name:en": "Monument to the Victims of Soviet Crimes",
+        "name:pl": "Ofiar Zbrodni Komunistycznych",
+        "name:uk": "Пам'ятник жертвам комуністичних злочинів",
+        "wikidata": "Q12138468",
+        "wikipedia": "uk:Пам'ятник жертвам комуністичних злочинів"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2168953263,
+      "lat": 49.8480119,
+      "lon": 24.016593,
+      "tags": {
+        "addr:housenumber": "18",
+        "addr:street": "Клепарівська вулиця",
+        "fee": "yes",
+        "name": "Музей пивоваріння",
+        "name:be": "Музей броварства",
+        "name:en": "Lviv Beer Museum",
+        "name:pl": "Muzeum Piwa Lwów",
+        "name:ru": "Львовский пивзавод",
+        "name:uk": "Музей пивоваріння",
+        "opening_hours": "We-Mo 10:30-18:00",
+        "tourism": "museum",
+        "website": "https://lvivarnya.com.ua/",
+        "wikidata": "Q4306415",
+        "wikipedia": "uk:Музей пивоваріння (Львів)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2168953266,
+      "lat": 49.8344815,
+      "lon": 24.0186798,
+      "tags": {
+        "name": "Національний музей \"Тюрма на Лонцького\"",
+        "name:en": "National Museum & Memorial to the Victims of Occupation",
+        "name:ja": "国立虐殺記念館、博物館",
+        "name:pl": "Muzeum Pamięci Narodowej „Więzienie przy Łąckiego” we Lwowie",
+        "name:ru": "Национальный музей \"Тюрьма на Лонцкого\"",
+        "name:tr": "Nazi Soviet muzesi",
+        "name:uk": "Національний музей \"Тюрма на Лонцького\"",
+        "opening_hours": "Mo-Sa 10:00-13:00, 14:00-19:00; Su 10:00-13:00, 14:00-17:00",
+        "phone": "+380 322 47 4220",
+        "tourism": "museum",
+        "website": "http://www.lonckoho.lviv.ua",
+        "wikidata": "Q4467697",
+        "wikipedia": "uk:Тюрма на Лонцького"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2202953925,
+      "lat": 49.8370281,
+      "lon": 24.0629017,
+      "tags": {
+        "historic": "memorial",
+        "inscription": "ТАРАС ШЕВЧЕНКО\nІ мене в сім'ї великій,\nВ сім'ї вольній, новій,\nНе забудьте пом'янути\nНе злим тихим словом",
+        "name": "Тарасу Шевченку",
+        "name:uk": "Тарасу Шевченку",
+        "wikidata": "Q12138430",
+        "wikipedia": "uk:Пам'ятник Тарасові Шевченку (Личаків)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2207398299,
+      "lat": 49.8514992,
+      "lon": 24.0246275,
+      "tags": {
+        "historic": "memorial",
+        "image": "File:Holocaust_monument_in_Lviv.JPG",
+        "name": "Пам'ятник жертвам львівського єврейського ґетто",
+        "name:be": "Помнік ахвярам Львоўскага жыдоўскага гета",
+        "name:en": "Monument to victims of the Lvov ghetto",
+        "name:uk": "Пам'ятник жертвам львівського єврейського ґетто",
+        "wikidata": "Q707561",
+        "wikipedia": "uk:Львівське гето"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2310900918,
+      "lat": 49.842417,
+      "lon": 24.0324633,
+      "tags": {
+        "fee": "yes",
+        "name": "Львівський історичний музей",
+        "name:be": "Львоўскі гістарычны музей",
+        "name:it": "Museo storico di Leopoli",
+        "name:pl": "Muzeum Historyczne we Lwowie",
+        "name:ru": "Львовский исторический музей",
+        "name:uk": "Львівський історичний музей",
+        "tourism": "museum",
+        "wikidata": "Q4271084",
+        "wikipedia": "uk:Львівський історичний музей"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2340884755,
+      "lat": 49.8468773,
+      "lon": 24.0305969,
+      "tags": {
+        "name": "Музей пам'яток стародавнього Львова",
+        "name:ru": "Музей памятников древнего Львова",
+        "name:uk": "Музей пам'яток стародавнього Львова",
+        "tourism": "museum",
+        "wikidata": "Q12130571",
+        "wikipedia": "uk:Музей пам'яток стародавнього Львова"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2371041470,
+      "lat": 49.8782126,
+      "lon": 24.039304,
+      "tags": {
+        "historic": "memorial",
+        "name": "Борцям за волю У"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2444084859,
+      "lat": 49.8345344,
+      "lon": 24.0244261,
+      "tags": {
+        "historic": "memorial",
+        "material": "wood",
+        "memorial": "cross",
+        "name": "Загиблим у концтаборі «Шталаг 328»",
+        "name:uk": "Загиблим у концтаборі «Шталаг 328»",
+        "wikidata": "Q4050008",
+        "wikipedia": "uk:Шталаг 328"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2491577004,
+      "lat": 49.845588,
+      "lon": 24.015091,
+      "tags": {
+        "historic": "memorial",
+        "image": "https://photos.app.goo.gl/woXe9cZs7eW46tV27",
+        "mapillary": "303189478026493",
+        "memorial": "obelisk",
+        "name": "Меморіал Вишневському та Капустинському",
+        "name:en": "monument to T. Wisniowski and J. Kapuscinski",
+        "name:pl": "Pomnik Wiśniowskiego i Kapuścińskiego",
+        "name:uk": "Меморіал Вишневському та Капустинському",
+        "source": "http://www.lvivcenter.org/pl/lia/description/?ci_objectid=110",
+        "subject:wikidata": "Q9356960",
+        "subject:wikipedia": "pl:Teofil Wiśniowski (powstaniec)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2491584636,
+      "lat": 49.8397366,
+      "lon": 24.0292716,
+      "tags": {
+        "historic": "memorial",
+        "memorial": "statue",
+        "name": "Пам'ятник Матері Божої",
+        "name:be": "Маці Божая",
+        "name:pl": "Statua Matki Bożej",
+        "name:uk": "Пам'ятник Матері Божої"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2492009727,
+      "lat": 49.8350696,
+      "lon": 24.0166683,
+      "tags": {
+        "description": "Ініціювали відновлення викладачі та студенти Інституту інженерної механіки та транспорту університету, а архітектурно-планувальне вирішення її відновлення розробив заступник директора Інституту архітектури Ярослав Ракочий.",
+        "historic": "monument",
+        "image": "http://wiki.lp.edu.ua/wiki/images/0/0d/Lviv_Polytechnic_Godmother.jpg",
+        "name": "Статуя Божої Матері",
+        "name:pl": "Statua Matki Bożej",
+        "name:uk": "Статуя Божої Матері",
+        "start_date": "2010"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2511169118,
+      "lat": 49.8550003,
+      "lon": 23.9977254,
+      "tags": {
+        "historic": "memorial",
+        "name": "Могила 28 членів ОУН",
+        "name:uk": "Могила 28 членів ОУН"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2591187106,
+      "lat": 49.8653773,
+      "lon": 23.9977734,
+      "tags": {
+        "historic": "memorial",
+        "name": "Скульптура Матері Божої",
+        "name:uk": "Скульптура Матері Божої"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2605861880,
+      "lat": 49.830732,
+      "lon": 24.0227357,
+      "tags": {
+        "historic": "memorial",
+        "name": "Борцям за волю України",
+        "name:pl": "Bojowników o Wolność Ukrainy",
+        "name:uk": "Борцям за волю України"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2704420589,
+      "lat": 49.8360025,
+      "lon": 24.0057221,
+      "tags": {
+        "artist_name": "Микола Посікіра",
+        "height": "7",
+        "historic": "memorial",
+        "inscription": "СТЕПАН БАНДЕРА",
+        "mapillary": "754386345444155",
+        "material": "bronze",
+        "memorial": "statue",
+        "name": "Степанові Бандері",
+        "name:pl": "Stepan Bandera",
+        "name:uk": "Степанові Бандері",
+        "start_date": "2007",
+        "subject": "Степан Бандера",
+        "subject:wikidata": "Q157280",
+        "wikidata": "Q1987294",
+        "wikimedia_commons": "https://commons.wikimedia.org/wiki/File:Львів_Меморіал_Степану_Бандері_2022.jpg",
+        "wikipedia": "uk:Пам'ятник Степанові Бандері (Львів)",
+        "wikipedia:pl": "Pomnik Stepana Bandery we Lwowie"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2710644806,
+      "lat": 49.8414546,
+      "lon": 24.0346376,
+      "tags": {
+        "historic": "memorial",
+        "material": "stone",
+        "memorial": "stele",
+        "name": "Синагога Золота Роза",
+        "name:de": "Goldene Rosen-Synagoge",
+        "name:en": "Golden Rose Synagogue",
+        "name:pl": "Synagoga Złotej Róży",
+        "name:uk": "Синагога Золота Роза"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2710644807,
+      "lat": 49.8459361,
+      "lon": 24.0274087,
+      "tags": {
+        "historic": "memorial",
+        "name": "Передміська синагога",
+        "name:de": "Große Vorstadt-Synagoge",
+        "name:en": "Great Suburb Synagogue",
+        "name:pl": "Wielka Synagoga Przedmiejska",
+        "name:uk": "Передміська синагога"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3240367718,
+      "lat": 49.8302255,
+      "lon": 24.0568414,
+      "tags": {
+        "historic": "memorial",
+        "name": "Віктор Гурняк",
+        "name:uk": "Віктор Гурняк",
+        "subject:wikidata": "Q18326055",
+        "subject:wikipedia": "uk:Гурняк Віктор Петрович"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3450921116,
+      "lat": 49.8273742,
+      "lon": 24.1011722,
+      "tags": {
+        "historic": "memorial",
+        "image": "https://photos.app.goo.gl/zqZWioRMoK7Kyfqk8",
+        "mapillary": "368114914575429",
+        "name": "Лев",
+        "name:en": "Lion",
+        "name:uk": "Лев"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3554373676,
+      "lat": 49.8138345,
+      "lon": 23.9756856,
+      "tags": {
+        "historic": "memorial",
+        "name": "Жертвам голодомору-геноциду та депортацій XX століття",
+        "name:uk": "Жертвам голодомору-геноциду та депортацій XX століття"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3554373677,
+      "lat": 49.8410376,
+      "lon": 24.0331169,
+      "tags": {
+        "historic": "memorial",
+        "memorial": "statue",
+        "name": "Леопольдові фон Захер-Мазоху",
+        "name:en": "Monument to Leopold von Sacher-Masoch",
+        "name:uk": "Леопольдові фон Захер-Мазоху"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3554373678,
+      "lat": 49.8444162,
+      "lon": 24.032343,
+      "tags": {
+        "historic": "memorial",
+        "name": "Юрієві Кульчицькому",
+        "name:pl": "Jerzy Franciszek Kulczycki",
+        "name:uk": "Юрієві Кульчицькому"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3554373680,
+      "lat": 49.8395083,
+      "lon": 23.9944322,
+      "tags": {
+        "historic": "memorial",
+        "inscription": "МОЖЛИВIСТЬ ДОВЕДЕНА ДІЛОМ",
+        "memorial": "sculpture",
+        "name": "Пальма Мерцалова",
+        "name:uk": "Пальма Мерцалова"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3554373683,
+      "lat": 49.8275427,
+      "lon": 24.0457548,
+      "tags": {
+        "historic": "memorial",
+        "name": "Пабло Руїса Пікассо",
+        "name:uk": "Пабло Руїса Пікассо"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3554373685,
+      "lat": 49.8411241,
+      "lon": 24.0282741,
+      "tags": {
+        "architect": "Юрій Диба, Юрій Хромей",
+        "height": "12",
+        "historic": "memorial",
+        "image": "https://photos.app.goo.gl/qZg5AECV4gYoYpGJ8",
+        "memorial": "stele",
+        "name": "Хвиля національного відродження",
+        "name:be": "Хваля нацыянальнага адрадджэння",
+        "name:uk": "Хвиля національного відродження",
+        "start_date": "24.08.1992"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3554373686,
+      "lat": 49.8459727,
+      "lon": 24.025865,
+      "tags": {
+        "historic": "memorial",
+        "name": "Ромуальдо і Пелагеї",
+        "name:uk": "Ромуальдо і Пелагеї"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3625914924,
+      "lat": 49.8367577,
+      "lon": 24.0198375,
+      "tags": {
+        "email": "muzejsk@ukr.net",
+        "name": "Музично-меморіальний музей С. Крушельницької",
+        "name:ru": "Музыкально-мемориальный музей С. Крушельницкой",
+        "name:uk": "Музично-меморіальний музей С. Крушельницької",
+        "official_name": "Музично-меморіальний музей Соломії Крушельницької у м. Львові",
+        "operator": "Управління культури Львівської облдержадміністрації",
+        "phone": "+380 322 61 0476",
+        "tourism": "museum",
+        "wikidata": "Q12130696",
+        "wikipedia": "uk:Музично-меморіальний музей Соломії Крушельницької"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3625922335,
+      "lat": 49.8354288,
+      "lon": 24.0300593,
+      "tags": {
+        "name": "Меморіальний музей-майстерня Теодозії Бриж",
+        "name:ru": "Мемориальный музей-мастерская Теодозии Бриж",
+        "name:uk": "Меморіальний музей-майстерня Теодозії Бриж",
+        "phone": "+380 322 61 3114",
+        "tourism": "museum"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3625947381,
+      "lat": 49.8363323,
+      "lon": 24.0340424,
+      "tags": {
+        "name": "Музей метрології та вимірювальної техніки",
+        "name:en": "Museum of Meteorology",
+        "name:uk": "Музей метрології та вимірювальної техніки",
+        "phone": "+380 322 61 6171",
+        "tourism": "museum"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3625962845,
+      "lat": 49.8375399,
+      "lon": 24.0153078,
+      "tags": {
+        "image": "http://lviv.travel/php_uploads/images/articleimages/ArticleImages_1438_d31fa1212e.jpg",
+        "name": "Художньо-меморіальний музей Олекси Новаківського",
+        "name:uk": "Художньо-меморіальний музей Олекси Новаківського",
+        "opening_hours": "Mo-Su 10:00-18:00; Fr off; Sa off",
+        "phone": "+380 322 61 0552",
+        "start_date": "1972",
+        "tourism": "museum",
+        "website": "https://www.facebook.com/novakivsky.museum/",
+        "wikidata": "Q12167978",
+        "wikipedia": "uk:Художньо-меморіальний музей Олекси Новаківського"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3625966455,
+      "lat": 49.8369161,
+      "lon": 24.0154789,
+      "tags": {
+        "name": "Художньо-меморіальний музей-майстерня Леопольда Левицького",
+        "name:uk": "Художньо-меморіальний музей-майстерня Леопольда Левицького",
+        "tourism": "museum",
+        "wikidata": "Q122243758"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3626869423,
+      "lat": 49.8431635,
+      "lon": 24.0323615,
+      "tags": {
+        "addr:housenumber": "26",
+        "addr:postcode": "79008",
+        "addr:street": "Вірменська вулиця",
+        "email": "gallery@iconart.com.ua",
+        "name": "Галерея сучасного сакрального мистецтва ICONART",
+        "name:en": "ICONART Contemporary Sacred Art Gallery",
+        "name:uk": "Галерея сучасного сакрального мистецтва ICONART",
+        "opening_hours": "Tu-Sa 12:00-18:00",
+        "phone": "+380 322 35 5295",
+        "tourism": "gallery",
+        "website": "http://iconart.com.ua"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3672335998,
+      "lat": 49.8378761,
+      "lon": 24.0132551,
+      "tags": {
+        "historic": "memorial",
+        "image": "https://photos.app.goo.gl/wbbtE24XuKoeCtRv8",
+        "inscription": "МИТРОПОЛИТ АНДРЕЙ",
+        "mapillary": "306453597503730",
+        "memorial": "statue",
+        "name": "Митрополиту Андрею Шептицькому",
+        "name:uk": "Митрополиту Андрею Шептицькому",
+        "wheelchair": "yes",
+        "wikidata": "Q25445448",
+        "wikipedia": "uk:Пам'ятник Митрополиту Андрею (Львів)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3682443244,
+      "lat": 49.841818,
+      "lon": 24.0314046,
+      "tags": {
+        "fee": "yes",
+        "name": "Оглядовий майданчик на Ратуші",
+        "name:be": "Аглядная пляцоўка на Ратушы",
+        "name:de": "Aussichtspunkt auf dem Rathausturm",
+        "name:en": "Viewpoint on the Town Hall",
+        "name:tr": "Belediye Binası",
+        "name:uk": "Оглядовий майданчик на Ратуші",
+        "tourism": "viewpoint"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3734462663,
+      "lat": 49.8370091,
+      "lon": 24.0047344,
+      "tags": {
+        "description": "Оглядовий майданчик на вежі церкви",
+        "tourism": "viewpoint"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3737538141,
+      "lat": 49.8225351,
+      "lon": 24.037253,
+      "tags": {
+        "historic": "memorial",
+        "name": "Медицині",
+        "name:uk": "Медицині"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3738052505,
+      "lat": 49.8376435,
+      "lon": 24.0278326,
+      "tags": {
+        "name": "Мініатюри замків Західної України",
+        "name:en": "The models of Western Ukrainian castles",
+        "name:ru": "Миниатюры замков Западной Украины",
+        "name:uk": "Мініатюри замків Західної України",
+        "tourism": "attraction"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3805629711,
+      "lat": 49.84495,
+      "lon": 23.9639149,
+      "tags": {
+        "historic": "memorial",
+        "name": "Пам'ятний знак на честь Івана Сірка",
+        "name:uk": "Пам'ятний знак на честь Івана Сірка"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3862564193,
+      "lat": 49.8336281,
+      "lon": 23.9979745,
+      "tags": {
+        "name": "Музей історії Львівської залізниці",
+        "name:be": "Музей гісторыі Львоўскай чыгункі",
+        "name:ru": "Музей истории Львовской железной дороги",
+        "name:uk": "Музей історії Львівської залізниці",
+        "opening_hours": "Mo-Fr 08:00-12:00,13:00-17:00",
+        "tourism": "museum",
+        "wikidata": "Q11786996",
+        "wikipedia": "uk:Музей історії Львівської залізниці"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3896169206,
+      "lat": 49.8367766,
+      "lon": 24.0197603,
+      "tags": {
+        "historic": "memorial",
+        "inscription": "В цьому буд нку з 1903 по 1952 рік проживала видатна українська співачка Соломія Крушельницька.",
+        "memorial": "plaque",
+        "name": "Соломії Крушельницькій",
+        "name:uk": "Соломії Крушельницькій"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4000385982,
+      "lat": 49.8427913,
+      "lon": 24.0630705,
+      "tags": {
+        "historic": "memorial",
+        "name": "Тарасові Шевченку",
+        "name:uk": "Тарасові Шевченку"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4007349835,
+      "lat": 49.8410027,
+      "lon": 24.0287546,
+      "tags": {
+        "historic": "memorial",
+        "name": "Пам'ятник солдату Швейку",
+        "name:pl": "Pomnik Szwejka",
+        "name:uk": "Пам'ятник солдату Швейку"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4034634954,
+      "lat": 49.824593,
+      "lon": 24.0185157,
+      "tags": {
+        "historic": "memorial"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4072277355,
+      "lat": 49.8509909,
+      "lon": 23.9973802,
+      "tags": {
+        "historic": "memorial",
+        "memorial": "grave",
+        "name": "Богдан-Ігор Антонич",
+        "name:en": "Bohdan Ihor Antonych",
+        "name:pl": "Bohdan Ihor Antonycz",
+        "name:uk": "Богдан-Ігор Антонич",
+        "subject:wikidata": "Q890749",
+        "subject:wikipedia": "uk:Богдан-Ігор Антонич"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4072386868,
+      "lat": 49.840018,
+      "lon": 24.0112875,
+      "tags": {
+        "description": "Будинок у Львові, де Антонич мешкав із 1928 до 1937 р.",
+        "heritage": "no",
+        "historic": "memorial",
+        "memorial": "plaque",
+        "name": "Меморіальна дошка Богдана-Ігора Антонича",
+        "name:uk": "Меморіальна дошка Богдана-Ігора Антонича",
+        "subject:wikidata": "Q890749",
+        "subject:wikipedia": "uk:Богдан-Ігор Антонич"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4104918222,
+      "lat": 49.8281523,
+      "lon": 24.0149643,
+      "tags": {
+        "historic": "memorial",
+        "name": "Богородиці Діві",
+        "name:uk": "Богородиці Діві"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4133793549,
+      "lat": 49.8344196,
+      "lon": 24.0200687,
+      "tags": {
+        "historic": "memorial",
+        "inscription": "Пам'яті жертв НКВД, Гестапо, МГБ 1939—1953 років",
+        "memorial": "plaque"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4138026392,
+      "lat": 49.8345164,
+      "lon": 24.0166593,
+      "tags": {
+        "historic": "memorial",
+        "memorial": "statue",
+        "name": "Михайлові Вербицькому",
+        "name:en": "Mykhailo Verbytsky",
+        "name:uk": "Михайлові Вербицькому"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4138026414,
+      "lat": 49.8354635,
+      "lon": 24.0133779,
+      "tags": {
+        "description": "Місток, споруджений у 1894 році за проектом М. Тульє, одного із засновників теорії залізобетону. Був виготовлений як реклама на промисловій виставці.",
+        "description:en": "A bridge, built in 1894 and designed by M. Toul. one of the founders of the theory of reinforced concrete. Was made as advertising on an industrial exhibition.",
+        "description:ru": "Мост, построенный в 1894 году по проекту М. Тулье, одного из основателей теории железобетона. Был изготовлен как реклама на промышленной выставке.",
+        "description:uk": "Місток, споруджений у 1894 році за проектом М. Тульє, одного із засновників теорії залізобетону. Був виготовлений як реклама на промисловій виставці.",
+        "name": "Місток Тульє",
+        "name:en": "Thullie's bridge",
+        "name:ru": "Мостик",
+        "name:uk": "Місток Тульє",
+        "start_date": "1894",
+        "tourism": "attraction"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4259060790,
+      "lat": 49.8339677,
+      "lon": 24.0323084,
+      "tags": {
+        "name": "Мінералогічний музей",
+        "name:uk": "Мінералогічний музей",
+        "operator": "ЛНУ",
+        "tourism": "museum",
+        "wikidata": "Q20082584"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4266912968,
+      "lat": 49.8422181,
+      "lon": 24.0336914,
+      "tags": {
+        "name": "Друкарня-музей",
+        "name:de": "Druckereimuseum",
+        "name:en": "The History of Printing Museum",
+        "name:uk": "Друкарня-музей",
+        "tourism": "museum"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4353758989,
+      "lat": 49.8279945,
+      "lon": 24.0289788,
+      "tags": {
+        "tourism": "viewpoint"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4438978092,
+      "lat": 49.8494028,
+      "lon": 24.031058,
+      "tags": {
+        "historic": "memorial",
+        "name": "Пам'ятник Христу",
+        "name:uk": "Пам'ятник Христу"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4502260289,
+      "lat": 49.8378173,
+      "lon": 24.0156601,
+      "tags": {
+        "image": "https://scontent-vie1-1.xx.fbcdn.net/t31.0-8/14102831_1111401135621976_1166043401173412188_o.jpg",
+        "level": "3",
+        "name": "Художньо-меморіальний музей Олени Кульчицької",
+        "name:be": "Музей ім. А.Кульчыцкай",
+        "name:uk": "Художньо-меморіальний музей Олени Кульчицької",
+        "opening_hours": "Mo-Fr 10:00-18:00",
+        "phone": "+380 322 61 0706",
+        "tourism": "museum",
+        "website": "http://facebook.com/pages/художньо-меморіальний-музей-Олени-Кульчицької/141096795985753"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4504377818,
+      "lat": 49.816019,
+      "lon": 24.0205335,
+      "tags": {
+        "historic": "memorial",
+        "memorial": "stele",
+        "name": "Соколу-Батьку",
+        "name:uk": "Соколу-Батьку"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4507188022,
+      "lat": 49.8378196,
+      "lon": 24.0155767,
+      "tags": {
+        "historic": "memorial",
+        "inscription": "У цьому будинку у 1938-1967 роках жила й творила Народний художник УРСР Олена Кульчицька",
+        "memorial": "plaque",
+        "name": "Олені Кульчицькій",
+        "name:uk": "Олені Кульчицькій"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4507196936,
+      "lat": 49.8369271,
+      "lon": 24.0151022,
+      "tags": {
+        "historic": "memorial",
+        "inscription": "У цьому будинку працював з 1944 по 1972 рік головним лікарем видатний фтизіатр Поважний П.А.",
+        "memorial": "plaque",
+        "name": "Поважному П. А.",
+        "name:uk": "Поважному П. А."
+      }
+    },
+    {
+      "type": "node",
+      "id": 4541066563,
+      "lat": 49.830779,
+      "lon": 24.047925,
+      "tags": {
+        "historic": "memorial"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4569164135,
+      "lat": 49.8837105,
+      "lon": 24.0757806,
+      "tags": {
+        "historic": "monument",
+        "name": "Тарасові Шевченку",
+        "name:uk": "Тарасові Шевченку"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4658761863,
+      "lat": 49.835327,
+      "lon": 24.0158947,
+      "tags": {
+        "historic": "monument",
+        "name": "Львівським політехнікам, полеглим у роки Другої світової війни",
+        "name:uk": "Львівським політехнікам, полеглим у роки Другої світової війни"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4692715345,
+      "lat": 49.8359714,
+      "lon": 24.0121797,
+      "tags": {
+        "historic": "memorial",
+        "inscription": "Заслужений​ діяч науки і техніки України, доктор технічних наук (1980), професор (1981), академік Академії будівництва України (1993) та міжнародної академії оригінальних ідей (1992).",
+        "inscription2": "Професор кафедри будівельних конструкцій та мостів НУ \"Львівська політехніка\".",
+        "memorial": "plaque",
+        "name": "Профессору Клименко Ф.Є.",
+        "name:en": "Professor Klimenko F.E.",
+        "name:uk": "Професору Клименко Ф.Є."
+      }
+    },
+    {
+      "type": "node",
+      "id": 4706258341,
+      "lat": 49.8338703,
+      "lon": 24.0321573,
+      "tags": {
+        "name": "Зоологічний музей",
+        "name:uk": "Зоологічний музей",
+        "operator": "ЛНУ ім. Івана Франка",
+        "tourism": "museum",
+        "wikidata": "Q12107052"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4706260448,
+      "lat": 49.8340419,
+      "lon": 24.032411,
+      "tags": {
+        "name": "Геологічний музей",
+        "name:uk": "Геологічний музей",
+        "operator": "ЛНУ ім. Івана Франка",
+        "tourism": "museum"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4716033089,
+      "lat": 49.8484241,
+      "lon": 24.0373512,
+      "tags": {
+        "historic": "memorial",
+        "memorial": "stone",
+        "name": "Високий Замок",
+        "name:en": "High Castle",
+        "name:uk": "Високий Замок"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4722192391,
+      "lat": 49.8309038,
+      "lon": 24.0564139,
+      "tags": {
+        "historic": "memorial",
+        "name": "Сергій Кузьмінський",
+        "name:en": "Serhii Kuzminskyi",
+        "name:uk": "Сергій Кузьмінський"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4793198152,
+      "lat": 49.8368726,
+      "lon": 24.0153237,
+      "tags": {
+        "historic": "memorial",
+        "inscription": "В цьому будинку в 1946-1973 рр. жив і працював видатний український радянський художник, заслужений діяч мистецтв УРСР Леопольд Іванович Левицький",
+        "memorial": "plaque",
+        "name": "Левицькому Л. І.",
+        "name:uk": "Левицькому Л. І."
+      }
+    },
+    {
+      "type": "node",
+      "id": 4793525820,
+      "lat": 49.8359361,
+      "lon": 24.0169925,
+      "tags": {
+        "date": "1839..1903",
+        "description": "Людина епохи Шевченка.",
+        "description:en": "Shevchenko's Contemporary.",
+        "historic": "memorial",
+        "inscription": "Корнило Устиянович — український живописець, іконописець, письменник і публіцист, громадський діяч. Найбільше проявився в церковному монументальному мистецтві. У 1882-1883 у Львові редагував й ілюстрував сатирично-гумористичний журнал „Зеркало“.",
+        "inscription:en": "Kornylo Ustyianovych - ukrainian painter, icon painter, writer, opinion journalist, public activist. He is best known for his ecclesiastic murals. In 1882-83 he edited and illustrated the satirical magazine Zerkalo.",
+        "memorial": "plaque",
+        "name": "Устияновичу К.",
+        "name:uk": "Устияновичу К."
+      }
+    },
+    {
+      "type": "node",
+      "id": 4796552727,
+      "lat": 49.8413606,
+      "lon": 24.0159789,
+      "tags": {
+        "alt_name": "Орач Борис Григорович",
+        "historic": "memorial",
+        "inscription": "Орач Борис Григорович. У цій школі з 1967 до 2001 працював видатний педагог.",
+        "memorial": "plaque",
+        "name": "Орачу Б. Г.",
+        "name:uk": "Орачу Б. Г."
+      }
+    },
+    {
+      "type": "node",
+      "id": 4803098212,
+      "lat": 49.8371437,
+      "lon": 24.0118,
+      "tags": {
+        "alt_name": "Андрей Шептицький",
+        "historic": "memorial",
+        "inscription": "Вулицю названо в честь слуги божого митрополита Андрея Шептицького (1865-1944)",
+        "memorial": "plaque",
+        "name": "Шептицькому А.",
+        "name:uk": "Шептицькому А."
+      }
+    },
+    {
+      "type": "node",
+      "id": 4804091317,
+      "lat": 49.8370209,
+      "lon": 24.0201853,
+      "tags": {
+        "historic": "memorial",
+        "inscription": "Роман Лубківський, поет, жив у цьому домі 1978-2015.",
+        "memorial": "plaque",
+        "name": "Лубківському Р.",
+        "name:uk": "Лубківському Р."
+      }
+    },
+    {
+      "type": "node",
+      "id": 4807416260,
+      "lat": 49.8360371,
+      "lon": 24.0145703,
+      "tags": {
+        "alt_name": "Станіслав Жерновий",
+        "historic": "memorial",
+        "inscription": "У цьому будинку з 1968 по 2014 рік працював талановитий будівельник, арганізатор, керівник, відмінник освіти, проректор Національного університету „Львівська політехніка“ Станіслав Жерновий",
+        "memorial": "plaque",
+        "name": "Жерновому С.",
+        "name:uk": "Жерновому С."
+      }
+    },
+    {
+      "type": "node",
+      "id": 4807803164,
+      "lat": 49.8348486,
+      "lon": 24.012217,
+      "tags": {
+        "historic": "memorial",
+        "inscription": "У цьому будинку у 1912 році відбулася перша присяга українських скаутів-пластунів, організованих основоположником „Пласту“ Олександром Тисовським. СКОБ!",
+        "memorial": "plaque",
+        "name": "Перша присяга скаутів",
+        "name:uk": "Перша присяга скаутів"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4807806444,
+      "lat": 49.8346003,
+      "lon": 24.0096395,
+      "tags": {
+        "alt_name": "Євген Коновалець",
+        "historic": "memorial",
+        "inscription": "Вулицю названо в честь видатного військового і політичного діяча полковника УНР, коменданта УВО, голови проводу ОУН Євгена Коновальця (1891-1938)",
+        "memorial": "plaque",
+        "name": "Коновальцю Є.",
+        "name:uk": "Коновальцю Є."
+      }
+    },
+    {
+      "type": "node",
+      "id": 4816606157,
+      "lat": 49.8398269,
+      "lon": 24.0122066,
+      "tags": {
+        "historic": "memorial",
+        "image": "https://photos.app.goo.gl/a8AzWY2dBtrMJMNc9",
+        "mapillary": "3233782666724440",
+        "name": "Богдан-Ігор Антонич",
+        "name:uk": "Богдан-Ігор Антонич"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4826551021,
+      "lat": 49.8432032,
+      "lon": 24.0309316,
+      "tags": {
+        "name": "Зелена канапа",
+        "name:en": "Green sofa",
+        "name:uk": "Зелена канапа",
+        "tourism": "gallery"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4831543644,
+      "lat": 49.8363096,
+      "lon": 24.0344335,
+      "tags": {
+        "historic": "memorial",
+        "memorial": "stone"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4834218621,
+      "lat": 49.8394818,
+      "lon": 24.0332497,
+      "tags": {
+        "name": "Інтерактивний музей \"Таємна аптека\"",
+        "name:pl": "Interaktywne Muzeum „Tajna Apteka”",
+        "name:uk": "Інтерактивний музей \"Таємна аптека\"",
+        "tourism": "museum"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4841185623,
+      "lat": 49.8371313,
+      "lon": 24.0215512,
+      "tags": {
+        "alt_name": "Марта Чорна-Медея",
+        "historic": "memorial",
+        "inscription": "У цьому будинку в 1941-1943 рр. мешкала легендарна розвідниця ОУН Марта Чорна-Медея, яка трагічно загинула у перестрілці з гестапівцями 23 травня 1943 р.",
+        "memorial": "plaque",
+        "name": "Марті Чорній-Медеї",
+        "name:uk": "Марті Чорній-Медеї"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4843973221,
+      "lat": 49.8467409,
+      "lon": 24.0585912,
+      "tags": {
+        "direction": "309",
+        "tourism": "viewpoint"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4848017922,
+      "lat": 49.8458421,
+      "lon": 24.0169414,
+      "tags": {
+        "name:tr": "Yahudi mezarlığı",
+        "tourism": "attraction"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4866173864,
+      "lat": 49.8240176,
+      "lon": 24.0400963,
+      "tags": {
+        "attraction": "animal",
+        "genus:uk": "ряд горопцеподібні",
+        "name": "Круки",
+        "name:uk": "Круки",
+        "species:uk": "родина воронові",
+        "taxon": "Corvus corax",
+        "tourism": "attraction"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4866173865,
+      "lat": 49.8238895,
+      "lon": 24.0401164,
+      "tags": {
+        "attraction": "animal",
+        "genus:uk": "ряд парнокопитні",
+        "name": "Лама",
+        "name:uk": "Лама",
+        "species:uk": "родина верблюдові",
+        "taxon": "Lama glama",
+        "tourism": "attraction"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4866173866,
+      "lat": 49.8238541,
+      "lon": 24.0403484,
+      "tags": {
+        "attraction": "animal",
+        "genus:uk": "ряд парнокопитні",
+        "name": "В'єтнамська свиня",
+        "name:uk": "В'єтнамська свиня",
+        "species:uk": "ряд парнокопитні",
+        "taxon": "Sus domesticus",
+        "tourism": "attraction"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4866173890,
+      "lat": 49.8241257,
+      "lon": 24.0402451,
+      "tags": {
+        "attraction": "animal",
+        "genus:uk": "ряд хижі",
+        "name": "Носуха",
+        "name:uk": "Носуха",
+        "species:uk": "родина ракунові",
+        "taxon": "Nasua nasua",
+        "tourism": "attraction"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4866173891,
+      "lat": 49.8241413,
+      "lon": 24.0401915,
+      "tags": {
+        "attraction": "animal",
+        "genus:uk": "ряд гризуни",
+        "name": "Бабак степовий",
+        "name:uk": "Бабак степовий",
+        "species:uk": "родина вивіркові",
+        "taxon": "Marmota bobak",
+        "tourism": "attraction"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4866173892,
+      "lat": 49.8241997,
+      "lon": 24.0402538,
+      "tags": {
+        "attraction": "animal",
+        "genus:uk": "ряд куроподібні",
+        "name": "Павич звичайний",
+        "name:uk": "Павич звичайний",
+        "taxon": "Pavo cristatus",
+        "tourism": "attraction"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4866173893,
+      "lat": 49.8241772,
+      "lon": 24.040333,
+      "tags": {
+        "attraction": "animal",
+        "genus:uk": "рід гусеподібні",
+        "name": "Гуси породи холмгор",
+        "name:uk": "Гуси породи холмгор",
+        "species:uk": "родина качкові",
+        "taxon": "Anser caerulescens",
+        "tourism": "attraction"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4866173894,
+      "lat": 49.8242188,
+      "lon": 24.0402914,
+      "tags": {
+        "attraction": "animal",
+        "name": "Кролики",
+        "name:uk": "Кролики",
+        "tourism": "attraction"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4866173895,
+      "lat": 49.8244597,
+      "lon": 24.0397824,
+      "tags": {
+        "attraction": "animal",
+        "name": "Поні",
+        "name:uk": "Поні",
+        "tourism": "attraction"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4866177611,
+      "lat": 49.8240444,
+      "lon": 24.0399434,
+      "tags": {
+        "attraction": "animal",
+        "genus:uk": "ряд хижі",
+        "name": "Єнот усурійський",
+        "name:uk": "Єнот усурійський",
+        "species:uk": "родина псові",
+        "taxon": "Nuctereutes procyonodes",
+        "tourism": "attraction"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4866177612,
+      "lat": 49.8240254,
+      "lon": 24.0395692,
+      "tags": {
+        "attraction": "animal",
+        "genus:uk": "ряд соколоподібні",
+        "name": "Канюк звичайний",
+        "name:uk": "Канюк звичайний",
+        "species:uk": "родина яструбові",
+        "taxon": "Buteo buteo",
+        "tourism": "attraction"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4866177613,
+      "lat": 49.8240548,
+      "lon": 24.0397771,
+      "tags": {
+        "attraction": "animal",
+        "genus:uk": "ряд хижі",
+        "name": "Лисиця звичайна",
+        "name:uk": "Лисиця звичайна",
+        "species:uk": "родина собачі",
+        "taxon": "Vulpes vulpes",
+        "tourism": "attraction"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4866177617,
+      "lat": 49.8241517,
+      "lon": 24.0397677,
+      "tags": {
+        "attraction": "animal",
+        "genus:uk": "ряд куроподібні",
+        "name": "Фазан золотий",
+        "name:uk": "Фазан золотий",
+        "species:uk": "родина фазанові",
+        "taxon": "Chrysolophus pictus",
+        "tourism": "attraction"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4885519888,
+      "lat": 49.8245033,
+      "lon": 24.0172983,
+      "tags": {
+        "historic": "memorial"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4885520199,
+      "lat": 49.8232262,
+      "lon": 24.0160992,
+      "tags": {
+        "historic": "memorial"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4931671023,
+      "lat": 49.8446059,
+      "lon": 24.0660961,
+      "tags": {
+        "museum": "open_air",
+        "name": "Музей народної архітектури і побуту імені Климентія Шептицького „Шевченківський гай“",
+        "name:de": "Museum für Volksarchitektur und Landleben „Schewtschenko-Hain“",
+        "name:en": "Skansen of Folk Architecture and Rural Life „Shevchenkivskyi Hai“",
+        "name:ru": "Музей народной архитектуры и быта им. Климентия Шептицкого „Шевченковский гай“",
+        "name:uk": "Музей народної архітектури і побуту імені Климентія Шептицького „Шевченківський гай“",
+        "tourism": "museum",
+        "website": "https://lvivskansen.org/",
+        "wikidata": "Q4522268",
+        "wikipedia": "uk:Шевченківський гай"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4947417542,
+      "lat": 49.8447353,
+      "lon": 24.0483024,
+      "tags": {
+        "description": "Панорама Львова-Підзамче",
+        "tourism": "viewpoint"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4947807121,
+      "lat": 49.8379619,
+      "lon": 24.0399586,
+      "tags": {
+        "tourism": "attraction"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4953495617,
+      "lat": 49.8285761,
+      "lon": 24.0134914,
+      "tags": {
+        "historic": "memorial",
+        "inscription": "У цьому місці 4 липня 1941 року гітлерівські кати розстріляли польских професорів львівських навчальних закладів та членів їх родин",
+        "inscription:pl": "Pomnik pamiętniający egzekucję polskich naukowców, wykładowców uczelni lwowskich, dokonaną nad ranem 4 lipca 1941 roku przez Niemców.",
+        "name": "Пам'ятник розстріляним професорам Львову",
+        "name:en": "Monument to the murdered professors of Lviv",
+        "name:pl": "Pomnik zamordowanych profesorów lwowskich na Wzgórzach Wuleckich w 1941 r.",
+        "name:uk": "Пам'ятник розстріляним професорам Львову",
+        "wikidata": "Q11823597",
+        "wikipedia": "pl:Pomnik zamordowanych profesorów lwowskich na Wzgórzach Wuleckich"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4953499728,
+      "lat": 49.8284948,
+      "lon": 24.0138066,
+      "tags": {
+        "historic": "memorial",
+        "inscription": "У цьому місці 4 липня 1941 року гітлерівські кати розстріляли польских професорів львівських навчальних закладів та членів їх родин",
+        "name": "Пам'ятний знак розстріляним професорам Львову",
+        "name:uk": "Пам'ятний знак розстріляним професорам Львову"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4958473669,
+      "lat": 49.8528137,
+      "lon": 24.0613066,
+      "tags": {
+        "tourism": "viewpoint"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4968381543,
+      "lat": 49.8335415,
+      "lon": 24.009644,
+      "tags": {
+        "historic": "memorial",
+        "name": "Пам'ятний знак жертвам СНІДу",
+        "name:en": "AIDS Memorial",
+        "name:uk": "Пам'ятний знак жертвам СНІД"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4970171099,
+      "lat": 49.8323613,
+      "lon": 24.0177708,
+      "tags": {
+        "historic": "memorial",
+        "inscription": "Львівському трамваю 100 років. 1894 — 1994",
+        "memorial": "plaque",
+        "name": "Меморіальна дошка, встановлена ​​до 100-річчя львівського трамвая",
+        "name:uk": "Меморіальна дошка, встановлена ​​до 100-річчя львівського трамвая"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4973721722,
+      "lat": 49.8408094,
+      "lon": 24.0318166,
+      "tags": {
+        "image": "https://d1cuyjsrcm0gby.cloudfront.net/1PPtbMmjFcrgSfXVndjv_g/thumb-2048.jpg",
+        "mapillary": "372893044002944",
+        "name": "Пуп Землі",
+        "name:en": "The Navel of the World",
+        "name:pl": "kwarera Lwów",
+        "name:ru": "Пуп Земли",
+        "name:uk": "Пуп Землі",
+        "tourism": "attraction"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5118142258,
+      "lat": 49.8351587,
+      "lon": 24.0146397,
+      "tags": {
+        "historic": "memorial",
+        "inscription": "Вихідний пункт першої нівелірної мережі м. Львова. Закладено у 1880 р. видатним астрономо-геодезистом, академіком Краківської АН, першим завідувачем кафедри геодезії, ректором Львівської Політехніки професором Домініком Зброжеком.",
+        "memorial": "plaque",
+        "name": "Вихідний пункт першої нівелірної мережі",
+        "name:uk": "Вихідний пункт першої нівелірної мережі"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5216296156,
+      "lat": 49.836323,
+      "lon": 24.0262373,
+      "tags": {
+        "historic": "memorial",
+        "name": "Василю Стефанику",
+        "name:en": "Vasyl Stefanyk",
+        "name:pl": "Wasyl Stefanyk",
+        "name:uk": "Василю Стефанику"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5261264521,
+      "lat": 49.8374272,
+      "lon": 24.022976,
+      "tags": {
+        "historic": "memorial",
+        "memorial": "sculpture",
+        "name": "Пам'ятник рюкзаку",
+        "name:be": "Помнік заплечніку",
+        "name:uk": "Пам'ятник рюкзаку"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5625528357,
+      "lat": 49.8311417,
+      "lon": 24.0057072,
+      "tags": {
+        "historic": "memorial",
+        "memorial": "plaque",
+        "name": "Галі Левицькій",
+        "name:en": "Halya Levytska",
+        "name:uk": "Галі Левицькій"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5627132431,
+      "lat": 49.8416097,
+      "lon": 24.0313316,
+      "tags": {
+        "fee": "yes",
+        "name": "Музей міста",
+        "name:be": "Музей горада",
+        "name:en": "City Museum",
+        "name:pl": "Muzeum Miasta",
+        "name:ru": "Музей города",
+        "name:uk": "Музей міста",
+        "tourism": "museum",
+        "wikidata": "Q131281229"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5628102138,
+      "lat": 49.8468793,
+      "lon": 23.9910547,
+      "tags": {
+        "historic": "memorial"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5633385287,
+      "lat": 49.8341043,
+      "lon": 24.0271403,
+      "tags": {
+        "tourism": "viewpoint"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5641357668,
+      "lat": 49.8256743,
+      "lon": 24.0167752,
+      "tags": {
+        "historic": "memorial",
+        "inscription": "Пам'ятний знак встановлений дітьми-грамадянами держави Ізраїль, які знайшли в цьому будинку притулок та батьківську ласку у 40 рр. після гітлерівської окупації Львова.",
+        "memorial": "plaque",
+        "name": "Пам'ятник знак від громадян держави Ізраїль",
+        "name:uk": "Пам'ятник знак від громадян держави Ізраїль",
+        "start_date": "2001"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5810434865,
+      "lat": 49.8423104,
+      "lon": 24.0318637,
+      "tags": {
+        "amenity": "bench",
+        "backrest": "yes",
+        "image": "https://photos.app.goo.gl/4VqBmecdiwRnZcnZ8",
+        "mapillary": "1447277168953901",
+        "tourism": "attraction"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5810434869,
+      "lat": 49.8501451,
+      "lon": 24.0412084,
+      "tags": {
+        "historic": "memorial",
+        "image": "https://photos.app.goo.gl/JYJDD53TXLRidMLJ6",
+        "mapillary": "1430520273967666",
+        "material": "stone",
+        "memorial": "stone",
+        "name": "Jan III Sobieski",
+        "name:uk": "Ян ІІІ Собеський",
+        "website": "https://wschodnik.pl/publicystyka/item/5978-piec-najstarszych-pomnikow-we-lwowie.html"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5810434870,
+      "lat": 49.8459259,
+      "lon": 24.0512599,
+      "tags": {
+        "tourism": "viewpoint"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5810811963,
+      "lat": 49.8537394,
+      "lon": 23.9961446,
+      "tags": {
+        "historic": "memorial",
+        "image": "https://photos.app.goo.gl/t1nbjCaA2wtrms5s6",
+        "mapillary": "755137031865765"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5810811964,
+      "lat": 49.8537932,
+      "lon": 23.9960155,
+      "tags": {
+        "cemetery": "grave",
+        "historic": "memorial",
+        "image": "https://photos.app.goo.gl/T1iDG7m9xdQr8PCh7",
+        "mapillary": "461074975178462",
+        "name": "Стрілецькі могили",
+        "name:uk": "Стрілецькі могили",
+        "religion": "christian"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5810811969,
+      "lat": 49.8544781,
+      "lon": 23.998071,
+      "tags": {
+        "image": "https://d1cuyjsrcm0gby.cloudfront.net/N_e4vr8Nrha9YsBKT4FNCA/thumb-2048.jpg",
+        "mapillary": "1184859085265393",
+        "tourism": "viewpoint"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5813412512,
+      "lat": 49.8299679,
+      "lon": 24.0582316,
+      "tags": {
+        "historic": "memorial",
+        "image": "https://photos.app.goo.gl/si5rWNq7wdkHN1ZZ7",
+        "mapillary": "745592252771355",
+        "memorial": "plaque",
+        "name": "Pierwotne miejsce wiecznego spoczynku Zwłok Nieznanaego Żołnierz. Obecnie Plac Piłsudskiego w Warszawie",
+        "name:uk": "Первісне місце спочинку Трупа Невідомого солдата. Зараз площа Пілсудського у Варшаві"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5813412516,
+      "lat": 49.8299693,
+      "lon": 24.057688,
+      "tags": {
+        "artwork_type": "stele",
+        "historic": "memorial",
+        "image": "https://photos.app.goo.gl/d7scVGRV56ycyXd89",
+        "mapillary": "2880454595555128",
+        "memorial": "plaque",
+        "name": "1918-1920 Tu leży żołnierz polski poległy za ojczyznę",
+        "name:uk": "1918-1920 Тут покоїться польський вояк, який загинув за Батьківщину"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5836840489,
+      "lat": 49.8374656,
+      "lon": 24.0228352,
+      "tags": {
+        "alt_name": "Памʼятник рюкзаку",
+        "name": "Памʼятник наплічнику",
+        "name:en": "Monument of the backpack",
+        "name:uk": "Памʼятник наплічнику",
+        "tourism": "attraction"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5842439885,
+      "lat": 49.841819,
+      "lon": 24.0308184,
+      "tags": {
+        "historic": "monument",
+        "name": "Площа Ринок",
+        "name:en": "Rynok square",
+        "name:pl": "Rynek",
+        "name:uk": "Площа Ринок"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6015195985,
+      "lat": 49.8327665,
+      "lon": 24.051349,
+      "tags": {
+        "cemetery": "grave",
+        "historic": "memorial",
+        "name": "Іван Мацялко",
+        "name:en": "Ivan Matsialko",
+        "name:uk": "Іван Мацялко"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6015282987,
+      "lat": 49.8304569,
+      "lon": 24.0571032,
+      "tags": {
+        "cemetery": "grave",
+        "historic": "memorial",
+        "name": "Дмитро Вітовський",
+        "name:en": "Dmytro Vitovskyi",
+        "name:uk": "Дмитро Вітовський"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6015282988,
+      "lat": 49.8306517,
+      "lon": 24.05731,
+      "tags": {
+        "historic": "memorial",
+        "name": "Лев Броварський",
+        "name:en": "Lev Brovarskyi",
+        "name:uk": "Лев Броварський"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6015298885,
+      "lat": 49.8300639,
+      "lon": 24.055423,
+      "tags": {
+        "cemetery": "grave",
+        "historic": "memorial",
+        "name": "Василь Сліпак",
+        "name:en": "Vasyl Slipak",
+        "name:uk": "Василь Сліпак"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6015353688,
+      "lat": 49.8318358,
+      "lon": 24.0550448,
+      "tags": {
+        "cemetery": "grave",
+        "historic": "memorial",
+        "name": "Володимир Івасюк",
+        "name:en": "Volodymyr Ivasiuk",
+        "name:uk": "Володимир Івасюк",
+        "tourism": "attraction",
+        "wikidata": "Q122278565"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6015377788,
+      "lat": 49.8323106,
+      "lon": 24.0534049,
+      "tags": {
+        "cemetery": "grave",
+        "historic": "memorial",
+        "name": "Віктор Чукарін",
+        "name:pl": "Wiktor Czukarin",
+        "name:uk": "Віктор Чукарін",
+        "wikidata": "Q122278422"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6015406185,
+      "lat": 49.8325588,
+      "lon": 24.0530283,
+      "tags": {
+        "cemetery": "grave",
+        "historic": "memorial",
+        "name": "Соломія Крушельницька",
+        "name:en": "Solomiia Krushelnytska",
+        "name:pl": "Solomija Kruszelnyćka",
+        "name:uk": "Соломія Крушельницька"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6015412385,
+      "lat": 49.833092,
+      "lon": 24.0529184,
+      "tags": {
+        "historic": "memorial",
+        "name": "Іван Франко",
+        "name:en": "Ivan Franko",
+        "name:uk": "Іван Франко",
+        "tourism": "attraction",
+        "wikidata": "Q28701325",
+        "wikimedia_commons": "File:Nadnadgrobok-franka-01.jpg",
+        "wikipedia": "uk:Надгробок Івана Франка"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6015412485,
+      "lat": 49.8331691,
+      "lon": 24.0527856,
+      "tags": {
+        "cemetery": "grave",
+        "historic": "memorial",
+        "name": "Микола Колесса",
+        "name:en": "Mykola Kolessa",
+        "name:pl": "Mikołaj Kolessa",
+        "name:uk": "Микола Колесса"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6015543685,
+      "lat": 49.8335146,
+      "lon": 24.052836,
+      "tags": {
+        "cemetery": "grave",
+        "historic": "memorial",
+        "image": "File:Могила Білозіра І.jpg",
+        "name": "Ігор Білозір",
+        "name:en": "Ihor Bilozir",
+        "name:uk": "Ігор Білозір",
+        "wikidata": "Q122279250"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6015552385,
+      "lat": 49.833455,
+      "lon": 24.0525704,
+      "tags": {
+        "historic": "memorial",
+        "name": "Роман Федорів",
+        "name:en": "Roman Fedoriv",
+        "name:uk": "Роман Федорів"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6015552386,
+      "lat": 49.8334096,
+      "lon": 24.0524923,
+      "tags": {
+        "cemetery": "grave",
+        "historic": "memorial",
+        "name": "Олександр Кривенко",
+        "name:en": "Oleksandr Kryvenko",
+        "name:uk": "Олександр Кривенко"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6020321020,
+      "lat": 49.8370874,
+      "lon": 24.0075271,
+      "tags": {
+        "historic": "memorial",
+        "inscription": "Михайло Горинь — видатний громадсько-політичний діяч, борець за волю України, багаторічний політв'язень співзасновник УГСб УРП і НРУ, депутат Верховної Ради України першого скликання, проживав у цьому будинку у 1964-2013 р.р.",
+        "memorial": "plaque",
+        "name": "Михайлу Гориню",
+        "name:uk": "Михайлу Гориню"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6047289989,
+      "lat": 49.8425755,
+      "lon": 24.0336014,
+      "tags": {
+        "historic": "memorial",
+        "memorial": "statue",
+        "name": "Никифорові-Епіфанієві Дровняку",
+        "name:pl": "pomnik Nikifora",
+        "subject:wikidata": "Q742370",
+        "subject:wikipedia": "uk:Никифор Дровняк"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6171844194,
+      "lat": 49.8401123,
+      "lon": 24.0195083,
+      "tags": {
+        "historic": "memorial",
+        "name": "100 років ЗУНР",
+        "name:es": "Monumento Conmemorativo a los 100 años de la RPUO",
+        "name:uk": "100 років ЗУНР"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6221119348,
+      "lat": 49.8425933,
+      "lon": 24.0323956,
+      "tags": {
+        "fee": "yes",
+        "name": "Музей скла",
+        "name:be": "Музей шкла",
+        "name:en": "Glass museum",
+        "name:ru": "Музей стекла",
+        "name:uk": "Музей скла",
+        "opening_hours": "Mo-Su 10:00-18:00",
+        "phone": "+380 93 782 7186",
+        "tourism": "museum",
+        "website": "https://www.glassmuseuminlviv.org/",
+        "wikidata": "Q12130581",
+        "wikipedia": "uk:Музей скла (Львів)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6292835443,
+      "lat": 49.8649991,
+      "lon": 24.0327554,
+      "tags": {
+        "historic": "memorial",
+        "memorial": "statue",
+        "name": "Скульптура Богородиці"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6294682341,
+      "lat": 49.8416626,
+      "lon": 24.0152786,
+      "tags": {
+        "historic": "memorial",
+        "memorial": "sculpture",
+        "name": "Українським бійцям Листопадового чину",
+        "name:uk": "Українським бійцям Листопадового чину"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6339170628,
+      "lat": 49.8448695,
+      "lon": 23.9639711,
+      "tags": {
+        "leaf_cycle": "evergreen",
+        "leaf_type": "needleleaved",
+        "natural": "tree",
+        "tourism": "attraction"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6416045486,
+      "lat": 49.8516163,
+      "lon": 23.9958202,
+      "tags": {
+        "historic": "memorial",
+        "memorial": "grave",
+        "name": "Ольга Басараб",
+        "name:uk": "Ольга Басараб"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6548887992,
+      "lat": 49.8406552,
+      "lon": 24.0309898,
+      "tags": {
+        "name": "Dwarf statue from Wroclaw",
+        "name:en": "Dwarf statue from Wroclaw",
+        "tourism": "attraction"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6746662985,
+      "lat": 49.8449988,
+      "lon": 24.0340045,
+      "tags": {
+        "historic": "memorial",
+        "memorial": "sculpture",
+        "name": "Меморіал Героїв Небесної Сотні",
+        "name:en": "Heavenly Hundred Heroes Memorial",
+        "name:pl": "Pomnik Bohaterów Niebiańskiej Setki",
+        "name:uk": "Меморіал Героїв Небесної Сотні"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6755623385,
+      "lat": 49.8461139,
+      "lon": 24.0454472,
+      "tags": {
+        "name": "Піраміда",
+        "name:ru": "Пирамида",
+        "name:uk": "Піраміда",
+        "tourism": "viewpoint"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6797558109,
+      "lat": 49.8494313,
+      "lon": 23.9812674,
+      "tags": {
+        "name": "Гаргуйлі",
+        "name:uk": "Гаргуйлі",
+        "tourism": "attraction"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6812583185,
+      "lat": 49.8450564,
+      "lon": 24.034141,
+      "tags": {
+        "historic": "monument",
+        "name": "Монумент Майдану",
+        "name:en": "Maidan memorial",
+        "name:uk": "Монумент Майдану"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7019861445,
+      "lat": 49.8396467,
+      "lon": 23.9879501,
+      "tags": {
+        "historic": "memorial",
+        "name": "Паротяг 9П-460",
+        "name:uk": "Паротяг 9П-460"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7115609821,
+      "lat": 49.8492275,
+      "lon": 24.0594214,
+      "tags": {
+        "direction": "340",
+        "tourism": "viewpoint"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7132138318,
+      "lat": 49.8454355,
+      "lon": 24.0605559,
+      "tags": {
+        "direction": "15",
+        "tourism": "viewpoint"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7140889890,
+      "lat": 49.8355337,
+      "lon": 24.0049486,
+      "tags": {
+        "historic": "memorial",
+        "memorial": "plaque"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7140889891,
+      "lat": 49.834604,
+      "lon": 24.0190587,
+      "tags": {
+        "historic": "memorial",
+        "memorial": "plaque"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7170652109,
+      "lat": 49.8441494,
+      "lon": 24.0680225,
+      "tags": {
+        "museum": "history",
+        "name": "Виставка с/г реманенту",
+        "name:en": "Exhibition of agricultural stock",
+        "name:uk": "Виставка с/г реманенту",
+        "tourism": "museum"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7265635220,
+      "lat": 49.8455344,
+      "lon": 23.9789193,
+      "tags": {
+        "historic": "memorial",
+        "material": "stone",
+        "memorial": "stone",
+        "name": "Алея Небесної Сотні",
+        "name:uk": "Алея Небесної Сотні"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7296553751,
+      "lat": 49.8090335,
+      "lon": 23.9874854,
+      "tags": {
+        "historic": "memorial",
+        "inscription": "Юліан Головінський",
+        "memorial": "bust",
+        "name": "Юліану Головінському",
+        "name:uk": "Юліану Головінському"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7296576134,
+      "lat": 49.8111885,
+      "lon": 23.9889331,
+      "tags": {
+        "historic": "memorial",
+        "inscription": "Тут був цвинтар, який ліквідовано в 1973 р. Вічна пам'ять померлим.",
+        "memorial": "stele",
+        "name": "Цвинтар",
+        "name:uk": "Цвинтар"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7297227037,
+      "lat": 49.8464186,
+      "lon": 24.0294997,
+      "tags": {
+        "historic": "memorial",
+        "inscription": "На цьму місці знаходилась синагога Темпель",
+        "material": "stone",
+        "memorial": "plaque",
+        "name": "Пам'ятник синагозі Темпель",
+        "name:en": "Memorial to Synagogue Tempel",
+        "name:uk": "Пам'ятник синагозі Темпель"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7297227038,
+      "lat": 49.8461803,
+      "lon": 24.0273782,
+      "tags": {
+        "historic": "memorial",
+        "inscription": "Тут знаходилась велика синагога",
+        "material": "stone",
+        "memorial": "plaque",
+        "name": "Memorial to Great Synagogue",
+        "name:uk": "Memorial to Great Synagogue"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7340222027,
+      "lat": 49.847037,
+      "lon": 24.0446694,
+      "tags": {
+        "direction": "20",
+        "tourism": "viewpoint"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7512125261,
+      "lat": 49.8511473,
+      "lon": 23.9972944,
+      "tags": {
+        "historic": "memorial",
+        "inscription": "Stefan Grabiński grave",
+        "memorial": "grave",
+        "name": "Stefan Grabiński",
+        "name:uk": "Stefan Grabiński"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7531869485,
+      "lat": 49.860359,
+      "lon": 23.9955527,
+      "tags": {
+        "name": "Вид на північну частину міста",
+        "name:en": "City view",
+        "name:uk": "Вид на північну частину міста",
+        "tourism": "viewpoint"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7531869585,
+      "lat": 49.8485005,
+      "lon": 24.031456,
+      "tags": {
+        "name": "Вид на місто",
+        "name:en": "City view",
+        "name:uk": "Вид на місто",
+        "tourism": "viewpoint"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7553571277,
+      "lat": 49.8224001,
+      "lon": 23.979487,
+      "tags": {
+        "historic": "memorial",
+        "memorial": "statue"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7564449705,
+      "lat": 49.8460146,
+      "lon": 24.064711,
+      "tags": {
+        "name": "Виставка землеробського реманенту",
+        "name:en": "Exhibition of agricultural equipment",
+        "name:uk": "Виставка землеробського реманенту",
+        "tourism": "museum"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7747119014,
+      "lat": 49.8250031,
+      "lon": 24.0369002,
+      "tags": {
+        "historic": "monument"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7796188890,
+      "lat": 49.8448674,
+      "lon": 24.0341236,
+      "tags": {
+        "tourism": "viewpoint"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7796188902,
+      "lat": 49.8448289,
+      "lon": 24.0335248,
+      "tags": {
+        "tourism": "viewpoint"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7902917634,
+      "lat": 49.8512417,
+      "lon": 23.9953893,
+      "tags": {
+        "historic": "memorial",
+        "inscription": "St. Józef Bilczewski",
+        "name": "St. Józef Bilczewski",
+        "name:uk": "St. Józef Bilczewski",
+        "tomb": "grave"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7950026898,
+      "lat": 49.8446329,
+      "lon": 24.0345409,
+      "tags": {
+        "historic": "memorial",
+        "memorial": "statue",
+        "name": "Скульптура Богородиці"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8002890185,
+      "lat": 49.851658,
+      "lon": 24.0237637,
+      "tags": {
+        "historic": "memorial",
+        "inscription": "Тут буде споруджено меморіал жертвам комуністичного терору",
+        "material": "stone",
+        "survey:date": "2020-10-13"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8008449377,
+      "lat": 49.8443697,
+      "lon": 24.0204987,
+      "tags": {
+        "fee": "yes",
+        "name": "Територія терору",
+        "name:uk": "Територія терору",
+        "official_name": "Меморіальний музей „Територія терору“",
+        "tourism": "museum"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8117187617,
+      "lat": 49.8324302,
+      "lon": 24.0240972,
+      "tags": {
+        "name": "Львівська цитадель",
+        "name:en": "Lviv Citadel",
+        "name:pl": "Cytadela Lwowska",
+        "name:ru": "Львовская Цитадель",
+        "name:uk": "Львівська цитадель",
+        "tourism": "attraction",
+        "wikidata": "Q4505914",
+        "wikipedia": "uk:Львівська цитадель"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8118868818,
+      "lat": 49.85156,
+      "lon": 24.0528558,
+      "tags": {
+        "name": "Фестиваль крафтового пива та вінілової музики",
+        "name:en": "Craft Beer and Vinyl Music Festival",
+        "name:uk": "Фестиваль крафтового пива та вінілової музики",
+        "tourism": "attraction"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8123780818,
+      "lat": 49.851343,
+      "lon": 24.0223502,
+      "tags": {
+        "name": "Меморіальний музей «Територія терору»",
+        "name:en": "Territory of Terror Memorial Museum",
+        "name:uk": "Меморіальний музей «Територія терору».",
+        "tourism": "museum"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8158053077,
+      "lat": 49.8413183,
+      "lon": 24.0346232,
+      "tags": {
+        "historic": "memorial",
+        "inscription": "На цьму місці знаходилась синагога Золота Роза",
+        "material": "stone",
+        "memorial": "plaque",
+        "name": "Memorial to Synagogue Golden Rose Synagogue",
+        "name:en": "Memorial to Synagogue Golden Rose Synagogue",
+        "name:pl": "Pomnik Synagogi Złotej Róży"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8427959817,
+      "lat": 49.8273227,
+      "lon": 23.9972227,
+      "tags": {
+        "historic": "castle",
+        "name": "Вілла Кшечуновича",
+        "name:uk": "Вілла Кшечуновича"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8789391028,
+      "lat": 49.8420079,
+      "lon": 24.0297148,
+      "tags": {
+        "name": "Дивна на Даху",
+        "name:ru": "Смотровая на Крыше",
+        "name:uk": "Дивна на Даху",
+        "tourism": "viewpoint"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8895078974,
+      "lat": 49.8435734,
+      "lon": 24.0345617,
+      "tags": {
+        "historic": "memorial",
+        "inscription": "1574-1974 ця меморіальна дошка встановлена на честь 400-річчя початку книгодрукування на Україні",
+        "memorial": "plaque",
+        "name": "400-річчя книгодрукування в Україні",
+        "name:en": "400th anniversary of book printing in Ukraine",
+        "name:pl": "400-lecie druku książek na Ukrainie",
+        "name:uk": "400-річчя книгодрукування в Україні"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9130372180,
+      "lat": 49.824998,
+      "lon": 24.020276,
+      "tags": {
+        "country": "UA",
+        "description:en": "Flag of Ukraine",
+        "description:uk": "Державний прапор України",
+        "flag:name": "Ukraine",
+        "flag:type": "national",
+        "flag:wikidata": "Q127974",
+        "height": "50",
+        "man_made": "flagpole",
+        "subject": "Ukraine",
+        "subject:wikidata": "Q212",
+        "tourism": "attraction"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9133170933,
+      "lat": 49.8356427,
+      "lon": 24.0182895,
+      "tags": {
+        "addr:housenumber": "2",
+        "addr:street": "Бібліотечна вулиця",
+        "image": "https://uk.wikipedia.org/wiki/Файл:Бібліотечна_5539-HDR.jpg",
+        "name": "Арсенал Сенявських",
+        "name:pl": "Arsenał Sieniawskich",
+        "name:uk": "Арсенал Сенявських",
+        "tourism": "attraction",
+        "wikidata": "Q1981179",
+        "wikipedia": "uk:Арсенал Сенявських"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9176688643,
+      "lat": 49.8433916,
+      "lon": 24.0308526,
+      "tags": {
+        "name": "Вірменське подвір'я",
+        "name:en": "Armenian Yard",
+        "name:pl": "Ormiański dziedziniec",
+        "name:ru": "Армянский дворик",
+        "name:uk": "Вірменське подвір'я",
+        "tourism": "attraction"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9685769767,
+      "lat": 49.8373582,
+      "lon": 24.0284125,
+      "tags": {
+        "historic": "memorial",
+        "name": "Францу Моцарту",
+        "name:uk": "Францу Моцарту"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9718895622,
+      "lat": 49.8382499,
+      "lon": 24.0347556,
+      "tags": {
+        "historic": "memorial",
+        "memorial": "plaque"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9895094240,
+      "lat": 49.8408941,
+      "lon": 24.0651902,
+      "tags": {
+        "historic": "memorial",
+        "memorial": "plaque"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9999368611,
+      "lat": 49.8504457,
+      "lon": 24.0349616,
+      "tags": {
+        "historic": "memorial"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9999411027,
+      "lat": 49.8504675,
+      "lon": 24.0360101,
+      "tags": {
+        "historic": "memorial"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10223318311,
+      "lat": 49.8293404,
+      "lon": 24.0402215,
+      "tags": {
+        "direction": "30",
+        "tourism": "viewpoint"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10276552105,
+      "lat": 49.8448838,
+      "lon": 24.0088295,
+      "tags": {
+        "addr:housenumber": "17",
+        "addr:postcode": "79016",
+        "addr:street": "вулиця Тараса Шевченка",
+        "name": "ART A.S.",
+        "name:en": "ART A.S.",
+        "name:uk": "ART A.S.",
+        "phone": "+0632839160",
+        "tourism": "gallery"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10297918524,
+      "lat": 49.85584,
+      "lon": 24.00644,
+      "tags": {
+        "direction": "-5",
+        "tourism": "viewpoint"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10308123450,
+      "lat": 49.8481567,
+      "lon": 24.0392645,
+      "tags": {
+        "tourism": "viewpoint"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10556450163,
+      "lat": 49.8418764,
+      "lon": 24.0240726,
+      "tags": {
+        "historic": "memorial",
+        "memorial": "plaque"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10845594782,
+      "lat": 49.8401281,
+      "lon": 24.0422424,
+      "tags": {
+        "historic": "memorial",
+        "memorial": "plaque"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10845594783,
+      "lat": 49.8291656,
+      "lon": 24.0250642,
+      "tags": {
+        "direction": "15",
+        "historic": "memorial",
+        "memorial": "plaque"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10857799035,
+      "lat": 49.8271421,
+      "lon": 23.996708,
+      "tags": {
+        "historic": "castle",
+        "name": "Вілла Ґражина",
+        "name:uk": "Вілла Ґражина"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10880360902,
+      "lat": 49.8832626,
+      "lon": 24.0360077,
+      "tags": {
+        "tourism": "viewpoint"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10964938781,
+      "lat": 49.844715,
+      "lon": 24.0316508,
+      "tags": {
+        "historic": "memorial",
+        "memorial": "obelisk"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11126382874,
+      "lat": 49.8318735,
+      "lon": 24.0549101,
+      "tags": {
+        "cemetery": "grave",
+        "historic": "memorial",
+        "name": "Мирослав Скорик",
+        "name:en": "Myroslav Skoryk",
+        "name:uk": "Мирослав Скорик"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11126382875,
+      "lat": 49.8322066,
+      "lon": 24.0537692,
+      "tags": {
+        "cemetery": "grave",
+        "historic": "memorial",
+        "name": "Іван Вакарчук",
+        "name:en": "Ivan Vakarchuk",
+        "name:uk": "Іван Вакарчук"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11182568537,
+      "lat": 49.8273421,
+      "lon": 24.0788918,
+      "tags": {
+        "name": "Залишки форту І світової війни",
+        "name:en": "Remains of the fort of World War I",
+        "name:ru": "Остатки форта I мировой войны",
+        "name:uk": "Залишки форту І світової війни",
+        "tourism": "attraction"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11197750577,
+      "lat": 49.8419333,
+      "lon": 24.0346648,
+      "tags": {
+        "historic": "memorial",
+        "memorial": "plaque"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11197750578,
+      "lat": 49.841909,
+      "lon": 24.0345438,
+      "tags": {
+        "historic": "memorial",
+        "memorial": "plaque"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11204214100,
+      "lat": 49.8340545,
+      "lon": 24.0130616,
+      "tags": {
+        "historic": "memorial",
+        "memorial": "plaque",
+        "name": "Квітка Цісик",
+        "name:uk": "Квітка Цісик"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11727439000,
+      "lat": 49.8586187,
+      "lon": 23.9866271,
+      "tags": {
+        "historic": "monument"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11833047520,
+      "lat": 49.8397391,
+      "lon": 24.0384749,
+      "tags": {
+        "addr:housenumber": "8",
+        "addr:street": "Личаківська вулиця",
+        "contact:facebook": "https://www.facebook.com/0300.com.ua",
+        "contact:instagram": "museum_in_the_dark_0300",
+        "contact:telegram": "museum_in_the_dark_0300",
+        "contact:viber": "+380733450300",
+        "email": "info@0300.com.ua",
+        "name": "Музей у темряві \"Третя після опівночі\"",
+        "name:uk": "Музей у темряві \"Третя після опівночі\"",
+        "opening_hours": "10:00-22:00",
+        "operator": "Фундація 03:00",
+        "payment:mastercard": "yes",
+        "payment:visa": "yes",
+        "phone": "+380 73 543 0300",
+        "tourism": "museum",
+        "website": "https://0300.com.ua/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11875086313,
+      "lat": 49.8452271,
+      "lon": 24.0173768,
+      "tags": {
+        "historic": "memorial",
+        "name": "Колишнє єврейське кладовище"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11875116818,
+      "lat": 49.8513088,
+      "lon": 24.0229558,
+      "tags": {
+        "historic": "memorial"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11877013729,
+      "lat": 49.8465598,
+      "lon": 24.02749,
+      "tags": {
+        "historic": "memorial",
+        "name": "Нафталі Герц Імбер",
+        "name:en": "Naftali Herz Imber"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11877013730,
+      "lat": 49.8489089,
+      "lon": 24.0272333,
+      "tags": {
+        "historic": "memorial",
+        "memorial": "war_memorial",
+        "name": "Пам'яті жертв політичних репресій"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11891020562,
+      "lat": 49.8353336,
+      "lon": 24.0488898,
+      "tags": {
+        "addr:housenumber": "52",
+        "addr:street": "Пекарська вулиця",
+        "check_date": "2024-05-08",
+        "level": "1",
+        "name": "Музей хвороб людини",
+        "name:pl": "Muzeum Historii Chorób",
+        "name:uk": "Музей історії хвороб",
+        "toilets": "yes",
+        "tourism": "museum",
+        "wikipedia": "uk:Музей хвороб людини"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11897390069,
+      "lat": 49.8514229,
+      "lon": 24.0526953,
+      "tags": {
+        "addr:housenumber": "24-26",
+        "addr:street": "Старознесенська вулиця",
+        "contact:facebook": "coffee.books.vintage",
+        "contact:instagram": "coffee.books.vintage",
+        "internet_access": "wlan",
+        "name": "Фестиваль кави, книг та вінтажу",
+        "name:en": "COFFEE, BOOKS & VINTAGE",
+        "operator": "!FESTrepublic",
+        "tourism": "attraction",
+        "website": "https://coffee.fest.lviv.ua"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12001028411,
+      "lat": 49.8410694,
+      "lon": 24.0272485,
+      "tags": {
+        "addr:housenumber": "15",
+        "addr:street": "проспект Свободи",
+        "fee": "yes",
+        "name": "Музей етнографії та художнього промислу",
+        "name:be": "Музей этнаграфіі і мастацкага промыслу",
+        "name:en": "Museum of Ethnography,Arts &Crafts",
+        "name:it": "Museo dell'etnografia e dell'artigianato",
+        "name:pl": "Muzeum Etnografii, Sztuki i Rzemiosła",
+        "name:uk": "Музей етнографії та художнього промислу",
+        "start_date": "1874",
+        "tourism": "museum",
+        "wikidata": "Q4306518",
+        "wikipedia": "uk:Музей етнографії та художнього промислу"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12465381241,
+      "lat": 49.8316654,
+      "lon": 24.0555713,
+      "tags": {
+        "cemetery": "grave",
+        "historic": "memorial",
+        "name": "Ірина Фаріон",
+        "name:en": "Iryna Farion",
+        "name:uk": "Ірина Фаріон",
+        "tourism": "attraction"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12465381242,
+      "lat": 49.8331119,
+      "lon": 24.0527885,
+      "tags": {
+        "cemetery": "grave",
+        "historic": "memorial",
+        "name": "Станіслав Людкевич",
+        "name:en": "Stanislav Liudkevych",
+        "name:uk": "Станіслав Людкевич",
+        "wikidata": "Q122279251"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12465381243,
+      "lat": 49.833292,
+      "lon": 24.0527529,
+      "tags": {
+        "cemetery": "grave",
+        "historic": "memorial",
+        "name": "Маркіян Шашкевич",
+        "name:en": "Markiian Shashkevych",
+        "name:uk": "Маркіян Шашкевич",
+        "wikidata": "Q122278440"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12465381245,
+      "lat": 49.834433,
+      "lon": 24.054953,
+      "tags": {
+        "architect": "Олег Луцик",
+        "artist_name": "Людвік Турович",
+        "historic": "memorial",
+        "material": "marble",
+        "name": "Пам'ятник жертвам Талергофу",
+        "name:en": "Thalerhof Concentration Camp Memorial",
+        "name:uk": "Пам'ятник жертвам Талергофу",
+        "start_date": "1934"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12466227894,
+      "lat": 49.8323504,
+      "lon": 24.0520204,
+      "tags": {
+        "historic": "memorial",
+        "name": "Меморіал учасників польського повстання 1830-31 рр."
+      }
+    },
+    {
+      "type": "node",
+      "id": 12466227895,
+      "lat": 49.832567,
+      "lon": 24.0570896,
+      "tags": {
+        "historic": "memorial",
+        "name": "Меморіал учасників польського повстання 1863-64 рр."
+      }
+    },
+    {
+      "type": "node",
+      "id": 12466227896,
+      "lat": 49.831322,
+      "lon": 24.0566995,
+      "tags": {
+        "cemetery": "grave",
+        "historic": "memorial",
+        "name": "Анна й Михайло Павлики",
+        "name:en": "Anna & Mykhailo Pavlyk",
+        "name:uk": "Анна й Михайло Павлики"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12616250211,
+      "lat": 49.8373412,
+      "lon": 24.0247629,
+      "tags": {
+        "direction": "255",
+        "historic": "memorial",
+        "memorial": "plaque"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12778593930,
+      "lat": 49.8740734,
+      "lon": 24.0570709,
+      "tags": {
+        "colour": "Білий",
+        "historic": "memorial",
+        "inscription": "Відсутній",
+        "material": "stone",
+        "name": "Колона на честь скасування панщини"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12798931882,
+      "lat": 49.8381315,
+      "lon": 24.004852,
+      "tags": {
+        "historic": "memorial",
+        "name": "Kazimierz Górski"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12871454027,
+      "lat": 49.8421632,
+      "lon": 24.0264858,
+      "tags": {
+        "museum": "history",
+        "name": "Apple Museum",
+        "operator": "Yabluka",
+        "tourism": "museum"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12886755497,
+      "lat": 49.8368727,
+      "lon": 24.0319131,
+      "tags": {
+        "description": "Пам'ятний знак на місці побиття композитора Ігоря Білозіра, внаслідок якого він помер",
+        "historic": "memorial",
+        "name": "Ігор Білозір",
+        "name:en": "Ihor Bilozir",
+        "name:uk": "Ігор Білозір"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12886814670,
+      "lat": 49.8363207,
+      "lon": 24.0331275,
+      "tags": {
+        "historic": "memorial",
+        "inscription": "У цьому будинку \nв 1988-2000 рр. \nжив, творив \nнародний артист \nУкраїни \n\nкомпозитор \nІгор \nБілозір",
+        "memorial": "plaque",
+        "name": "Ігор Білозір",
+        "name:en": "Ihor Bilozir",
+        "name:uk": "Ігор Білозір"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12898893005,
+      "lat": 49.8312793,
+      "lon": 24.0348158,
+      "tags": {
+        "addr:housenumber": "7",
+        "addr:street": "вулиця Шота Руставелі",
+        "name": "Zenyk Art Gallery",
+        "tourism": "gallery",
+        "website": "https://zag.com.ua"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13326417635,
+      "lat": 49.8417214,
+      "lon": 24.0243033,
+      "tags": {
+        "direction": "90",
+        "historic": "memorial",
+        "image": "https://static.wixstatic.com/media/d085b3_e4a29790b6874c3dad808082a74e8b5d~mv2.jpg/v1/fill/w_720,h_1089,al_c,q_85,enc_avif,quality_auto/d085b3_e4a29790b6874c3dad808082a74e8b5d~mv2.jpg",
+        "inscription": "У цьому будинку\n29 вересня 1881 року\nнародився економіст і\nліберальний мислитель\n\nЛЮДВІГ ФОН МІЗЕС\n\nUDWIG VON MISES\n\neconomist\nand liberal thinker\nwas born in this building\non September 29, 1881\n\n1881–1973",
+        "memorial": "plaque",
+        "name": "Ludwig von Mises Birthplace",
+        "wikidata": "Q84233",
+        "wikipedia": "en:Ludwig von Mises"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13358926830,
+      "lat": 49.8732959,
+      "lon": 24.0319041,
+      "tags": {
+        "historic": "memorial",
+        "memorial": "statue",
+        "name": "Скульптура Божої Матері",
+        "statue": "virgin"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13543135337,
+      "lat": 49.877645,
+      "lon": 24.0037832,
+      "tags": {
+        "historic": "memorial",
+        "memorial": "statue",
+        "name": "Скульптура Богородиці"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13564565328,
+      "lat": 49.8224814,
+      "lon": 24.033702,
+      "tags": {
+        "historic": "memorial",
+        "inscription": "Святий Шарбель - чудотворець\nІєромонах - самітник\n(08.05.1828-24.12.1898)\nСвятий Шарбелю, Божий угоднику, молися за нас!\nВстановлено і освячено 22.09.2019 р. Б.",
+        "memorial": "statue",
+        "name": "Святому Шарбелю"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13594723953,
+      "lat": 49.851623,
+      "lon": 24.0611225,
+      "tags": {
+        "historic": "memorial",
+        "inscription": "Пресвята Богородице Україну храни",
+        "memorial": "statue",
+        "name": "Статуя Богородиці"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13596295606,
+      "lat": 49.8492785,
+      "lon": 24.0287573,
+      "tags": {
+        "historic": "memorial",
+        "name": "Мозаїка Богородиці",
+        "name:uk": "Мозаїка Богородиці"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13608951300,
+      "lat": 49.8601061,
+      "lon": 24.0142104,
+      "tags": {
+        "historic": "memorial",
+        "name": "Томашу Масарику"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13672001613,
+      "lat": 49.866882,
+      "lon": 24.0231229,
+      "tags": {
+        "historic": "memorial",
+        "memorial": "statue",
+        "name": "Скульптура Богородиці"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13709824809,
+      "lat": 49.8443233,
+      "lon": 24.0662028,
+      "tags": {
+        "attraction": "animal",
+        "name": "Віслюк",
+        "tourism": "attraction"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13709824812,
+      "lat": 49.8444056,
+      "lon": 24.0662711,
+      "tags": {
+        "attraction": "animal",
+        "name": "Кінь",
+        "tourism": "attraction"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13709824813,
+      "lat": 49.8443841,
+      "lon": 24.0664108,
+      "tags": {
+        "attraction": "animal",
+        "name": "Гуси",
+        "tourism": "attraction"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13709824814,
+      "lat": 49.8445642,
+      "lon": 24.066081,
+      "tags": {
+        "attraction": "animal",
+        "name": "Вівці",
+        "tourism": "attraction"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13709824815,
+      "lat": 49.8444742,
+      "lon": 24.0661926,
+      "tags": {
+        "attraction": "animal",
+        "name": "Кози",
+        "tourism": "attraction"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13775825457,
+      "lat": 49.8748007,
+      "lon": 24.0399653,
+      "tags": {
+        "autor": "Олександр Гончарук",
+        "description": "Частина тексту: \"Кожна дитина має дочекатися свого тата чи маму... Скульптура - це реальний хлопчик, 12-річний Тимофій Чернишков. /.../ Тато Тимофія одужав і повернувся до сина.\nЦя скульптура - це символ надії для кожного нашого пацієнта.",
+        "historic": "memorial",
+        "memorial": "statue",
+        "name": "Тимофію Чернишкову"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14006559029,
+      "lat": 49.8562704,
+      "lon": 24.0152974,
+      "tags": {
+        "historic": "memorial",
+        "memorial": "plaque",
+        "name": "Ірина Фаріон",
+        "name:en": "Iryna Farion",
+        "name:uk": "Ірина Фаріон"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14069001209,
+      "lat": 49.8487413,
+      "lon": 24.0722307,
+      "tags": {
+        "tourism": "viewpoint"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14069001211,
+      "lat": 49.8482743,
+      "lon": 24.0761896,
+      "tags": {
+        "tourism": "viewpoint"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14129569758,
+      "lat": 49.8556423,
+      "lon": 24.053864,
+      "tags": {
+        "architect": "Михайло Федик",
+        "artist_name": "Роман Кикта",
+        "height": "5",
+        "historic": "memorial",
+        "name": "Ісус Христос та Євангелисти",
+        "name:en": "Jesus Christ and the Four Evangelists",
+        "name:uk": "Ісус Христос та Євангелисти",
+        "start_date": "2026-08-24"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14182872751,
+      "lat": 49.873517,
+      "lon": 24.0353432,
+      "tags": {
+        "historic": "memorial",
+        "material": "concrete",
+        "memorial": "sculpture"
+      }
+    },
+    {
+      "type": "way",
+      "id": 40887647,
+      "center": {
+        "lat": 49.8418475,
+        "lon": 24.0332091
+      },
+      "tags": {
+        "addr:housename": "Палац Любомирських",
+        "addr:housenumber": "10",
+        "addr:postcode": "79008",
+        "addr:street": "площа Ринок",
+        "building": "palace",
+        "building:levels": "3",
+        "name": "Палац Любомирських",
+        "name:be": "Палац Любамірскіх",
+        "name:en": "Lubomirski Palace",
+        "name:pl": "Pałac Lubomirskich",
+        "name:uk": "Палац Любомирських",
+        "start_date": "1600",
+        "tourism": "attraction",
+        "wikidata": "Q1634318",
+        "wikipedia": "uk:Палац Любомирських (Львів)"
+      }
+    },
+    {
+      "type": "way",
+      "id": 40887654,
+      "center": {
+        "lat": 49.842269,
+        "lon": 24.0328285
+      },
+      "tags": {
+        "addr:housename": "Палац Корнякта",
+        "addr:housenumber": "6",
+        "addr:street": "площа Ринок",
+        "building": "yes",
+        "building:levels": "4",
+        "check_date": "2024-12-10",
+        "name": "Кам'яниця Корнякта",
+        "name:be": "Камяніца Корнякта",
+        "name:en": "Koriniakt Palace (The Royal Town House)",
+        "name:it": "Palazzo Kornjakt",
+        "name:pl": "Kamienica Królewska \"Mały Wawel\"",
+        "name:ru": "Дворец Корнякта",
+        "name:uk": "Кам'яниця Корнякта",
+        "start_date": "1580",
+        "tourism": "museum",
+        "wikidata": "Q1982271",
+        "wikipedia": "uk:Палац Корнякта"
+      }
+    },
+    {
+      "type": "way",
+      "id": 40987616,
+      "center": {
+        "lat": 49.8413579,
+        "lon": 24.0305793
+      },
+      "tags": {
+        "addr:housename": "Львівський історичний музей",
+        "addr:housenumber": "24",
+        "addr:street": "площа Ринок",
+        "building": "yes",
+        "building:levels": "4",
+        "check_date": "2024-12-10",
+        "name": "Львівський історичний музей",
+        "name:en": "Lviv Historical Museum",
+        "name:pl": "Lwowskie Muzeum Historyczne",
+        "name:ru": "Львовский исторический музей",
+        "name:uk": "Львівський історичний музей",
+        "start_date": "1535",
+        "tourism": "museum",
+        "wikidata": "Q4271084",
+        "wikipedia": "uk:Львівський історичний музей"
+      }
+    },
+    {
+      "type": "way",
+      "id": 41265856,
+      "center": {
+        "lat": 49.8412598,
+        "lon": 24.0352697
+      },
+      "tags": {
+        "addr:housenumber": "5",
+        "addr:postcode": "79008",
+        "addr:street": "Підвальна вулиця",
+        "building": "yes",
+        "building:levels": "2",
+        "name": "Арсенал, Львівський державний історичний музей старовинної зброї",
+        "name:be": "Арсенал",
+        "name:en": "Lviv Arsenal Museum",
+        "name:it": "Arsenale di Leopoli",
+        "name:ja": "兵器博物館",
+        "name:pl": "Arsenał Miejski",
+        "name:uk": "Арсенал, Львівський державний історичний музей старовинної зброї",
+        "start_date": "1555",
+        "tourism": "museum",
+        "wheelchair": "limited",
+        "wikidata": "Q1967013",
+        "wikipedia": "uk:Міський арсенал (Львів)"
+      }
+    },
+    {
+      "type": "way",
+      "id": 60351849,
+      "center": {
+        "lat": 49.8224858,
+        "lon": 24.0322398
+      },
+      "tags": {
+        "addr:housenumber": "150",
+        "addr:street": "вулиця Івана Франка",
+        "building": "yes",
+        "building:levels": "2",
+        "name": "Музей Івана Франка",
+        "name:ru": "Львовский национальный литературно - мемориальный музей Ивана Франко",
+        "name:uk": "Музей Івана Франка",
+        "official_name": "Львівський національний літературно- меморіальний музей Івана Франка",
+        "tourism": "museum"
+      }
+    },
+    {
+      "type": "way",
+      "id": 113812201,
+      "center": {
+        "lat": 49.8304551,
+        "lon": 24.0585616
+      },
+      "tags": {
+        "historic": "memorial"
+      }
+    },
+    {
+      "type": "way",
+      "id": 113812209,
+      "center": {
+        "lat": 49.8306736,
+        "lon": 24.0579206
+      },
+      "tags": {
+        "denomination": "catholic",
+        "historic": "memorial",
+        "landuse": "cemetery",
+        "religion": "christian"
+      }
+    },
+    {
+      "type": "way",
+      "id": 131582482,
+      "center": {
+        "lat": 49.8301645,
+        "lon": 24.0581051
+      },
+      "tags": {
+        "alt_name": "Cmentarz Obrońców Lwowa",
+        "alt_name:en": "Cemetery of the Defenders of Lwów",
+        "alt_name:fr": "Cimetière des défenseurs de Lviv",
+        "historic": "monument",
+        "image": "https://photos.app.goo.gl/SM8uftfbqb7LSrxv6",
+        "landuse": "cemetery",
+        "name": "Меморіал львівських орлят",
+        "name:de": "Friedhof der Lemberger Adlerjungen",
+        "name:en": "Cemetery of Eaglets",
+        "name:fr": "Cimetière des Aiglons",
+        "name:pl": "Cmentarz Orląt Lwowskich",
+        "name:uk": "Меморіал львівських орлят",
+        "name:zh": "利沃夫保衛者公墓",
+        "religion": "christian",
+        "wikidata": "Q2393904",
+        "wikipedia": "uk:Польський військовий меморіал у Львові",
+        "wikipedia:pl": "pl:Cmentarz Orląt Lwowskich"
+      }
+    },
+    {
+      "type": "way",
+      "id": 150076896,
+      "center": {
+        "lat": 49.842895,
+        "lon": 24.0356431
+      },
+      "tags": {
+        "addr:housenumber": "4",
+        "addr:postcode": "79008",
+        "addr:street": "Підвальна вулиця",
+        "building": "yes",
+        "building:levels": "4",
+        "man_made": "tower",
+        "name": "Порохова Вежа",
+        "name:de": "Pulverturm",
+        "name:en": "Gunpowder Tower",
+        "name:fr": "Tour poudrière",
+        "name:pl": "Baszta Prochowa",
+        "name:uk": "Порохова Вежа",
+        "roof:shape": "hipped",
+        "source": "Bing",
+        "start_date": "1554",
+        "tourism": "attraction",
+        "tower:type": "defensive",
+        "wikidata": "Q4373143",
+        "wikipedia": "uk:Порохова вежа"
+      }
+    },
+    {
+      "type": "way",
+      "id": 150103572,
+      "center": {
+        "lat": 49.8351633,
+        "lon": 24.0556556
+      },
+      "tags": {
+        "historic": "memorial",
+        "memorial": "war_memorial",
+        "name": "Марсове поле",
+        "name:en": "Marsove pole (Field of Mars)",
+        "name:fr": "Marsove Pole (Champs de Mars)",
+        "name:pl": "Pole Marsowe",
+        "name:uk": "Марсове поле",
+        "wikidata": "Q16875657",
+        "wikipedia": "uk:Марсове поле (Львів)"
+      }
+    },
+    {
+      "type": "way",
+      "id": 151409890,
+      "center": {
+        "lat": 49.8429956,
+        "lon": 24.0346356
+      },
+      "tags": {
+        "addr:housenumber": "13",
+        "addr:postcode": "79008",
+        "addr:street": "Підвальна вулиця",
+        "building": "yes",
+        "building:levels": "2",
+        "image": "https://photos.app.goo.gl/un9KiJxRfdKASpLcA",
+        "name": "Королівський арсенал",
+        "name:be": "Каралеўскі арсенал",
+        "name:de": "Königliches Arsenal",
+        "name:en": "Royal Arsenal",
+        "name:pl": "Arsenał Królewski",
+        "name:tr": "On3mli katedral",
+        "name:uk": "Королівський арсенал",
+        "start_date": "1639",
+        "tourism": "museum",
+        "wheelchair": "no",
+        "wikidata": "Q4233747",
+        "wikipedia": "uk:Королівський арсенал"
+      }
+    },
+    {
+      "type": "way",
+      "id": 155134305,
+      "center": {
+        "lat": 49.8331532,
+        "lon": 24.0282928
+      },
+      "tags": {
+        "addr:housenumber": "42",
+        "addr:postcode": "79005",
+        "addr:street": "вулиця Михайла Драгоманова",
+        "building": "yes",
+        "building:levels": "2",
+        "museum": "history",
+        "name": "Національний музей",
+        "name:de": "Nationalmuseum",
+        "name:en": "Sheptytsky National Museum",
+        "name:pl": "Muzeum Narodowe",
+        "name:ru": "Национальный музей",
+        "name:uk": "Національний музей",
+        "note": "Вілла Еміля Дуніковського",
+        "opening_hours": "We-Su 10:00-18:00",
+        "start_date": "1897",
+        "tourism": "museum"
+      }
+    },
+    {
+      "type": "way",
+      "id": 164446921,
+      "center": {
+        "lat": 49.8433539,
+        "lon": 24.0365108
+      },
+      "tags": {
+        "addr:housenumber": "24",
+        "addr:postcode": "79008",
+        "addr:street": "вулиця Володимира Винниченка",
+        "building": "yes",
+        "building:levels": "3",
+        "name": "Музей археології ім. І. Крип'якевича",
+        "name:be": "Музей археалогіі ім. І. Крыпякевіча",
+        "name:pl": "Muzeum Archeologiczne im. I. Krypakiewicza",
+        "name:uk": "Музей археології ім. І. Крип'якевича",
+        "start_date": "1831",
+        "tourism": "museum"
+      }
+    },
+    {
+      "type": "way",
+      "id": 165220792,
+      "center": {
+        "lat": 49.83964,
+        "lon": 24.0370708
+      },
+      "tags": {
+        "addr:housenumber": "2",
+        "addr:street": "Митна площа",
+        "building": "yes",
+        "building:levels": "4",
+        "name": "Музей сакральної барокової скульптури Пінзеля",
+        "name:be": "Мкзей скульптуры Пінзэля",
+        "name:en": "Johann Georg Pinzel Sculpture Museum",
+        "name:pl": "Kościół Niepokalanego Poczęcia Najświętszej Maryi Panny i klasztor Klarysek we Lwowie",
+        "name:uk": "Музей скульптури Пінзеля",
+        "opening_hours": "Tu-Fr 11:00-17:00; Sa-Su 10:00-18:00",
+        "phone": "+380 322 75 6966",
+        "tourism": "museum",
+        "wikidata": "Q4235779",
+        "wikipedia": "uk:Музей сакральної барокової скульптури Пінзеля"
+      }
+    },
+    {
+      "type": "way",
+      "id": 165709572,
+      "center": {
+        "lat": 49.8412451,
+        "lon": 24.0213774
+      },
+      "tags": {
+        "addr:housenumber": "6",
+        "addr:postcode": "79000",
+        "addr:street": "вулиця Листопадового Чину",
+        "building": "house",
+        "building:levels": "3",
+        "historic": "monument",
+        "name": "Будинок вчених",
+        "name:en": "House of Scientists",
+        "name:es": "Casa de los Científicos",
+        "name:pl": "Kasyno Szlacheckie we Lwowie",
+        "name:uk": "Будинок вчених",
+        "start_date": "1896",
+        "wikidata": "Q4165616",
+        "wikimedia_commons": "Category:House of scientists, Lviv",
+        "wikipedia": "uk:Будинок вчених (Львів)"
+      }
+    },
+    {
+      "type": "way",
+      "id": 166224256,
+      "center": {
+        "lat": 49.837153,
+        "lon": 24.0254929
+      },
+      "tags": {
+        "addr:housenumber": "3",
+        "addr:street": "вулиця Василя Стефаника",
+        "building": "yes",
+        "building:levels": "3",
+        "name": "Львівська національна галерея мистецтв",
+        "name:en": "Lviv National Art Gallery",
+        "name:es": "Galería de arte de Leópolis",
+        "name:it": "Galleria nazionale d'arte di Leopoli",
+        "name:pl": "Lwowska Galeria Sztuki",
+        "name:uk": "Львівська національна галерея мистецтв",
+        "official_name": "Львівська національна галерея мистецтв імені Бориса Возницького",
+        "official_name:pl": "Lwowska Galeria Sztuki im. Borysa Woźnickiego",
+        "official_name:uk": "Львівська національна галерея мистецтв імені Бориса Возницького",
+        "old_name": "Льві́вська карти́нна галере́я",
+        "old_name:es": "Galería de cuadros de Leópolis",
+        "old_name:pl": "Lwowska Galeria Obrazów",
+        "old_name:uk": "Льві́вська карти́нна галере́я",
+        "tourism": "museum",
+        "wikidata": "Q2391444",
+        "wikipedia": "uk:Львівська національна галерея мистецтв імені Бориса Возницького"
+      }
+    },
+    {
+      "type": "way",
+      "id": 166224257,
+      "center": {
+        "lat": 49.8380039,
+        "lon": 24.0277112
+      },
+      "tags": {
+        "addr:housenumber": "15-А",
+        "addr:postcode": "79005",
+        "addr:street": "вулиця Миколая Коперника",
+        "building": "yes",
+        "building:levels": "2",
+        "name": "Музей мистецтва давньої української книги",
+        "name:en": "Museum of Ancient Ukrainian Books",
+        "name:tr": "Eski kitap müzesi",
+        "name:uk": "Музей мистецтва давньої української книги",
+        "tourism": "museum",
+        "wikidata": "Q4306287",
+        "wikipedia": "uk:Музей мистецтва давньої української книги"
+      }
+    },
+    {
+      "type": "way",
+      "id": 166638394,
+      "center": {
+        "lat": 49.8366088,
+        "lon": 24.0231391
+      },
+      "tags": {
+        "building": "yes",
+        "name": "Русалка Дністрова",
+        "name:uk": "Русалка Дністрова",
+        "tourism": "museum"
+      }
+    },
+    {
+      "type": "way",
+      "id": 170011995,
+      "center": {
+        "lat": 49.8341293,
+        "lon": 24.0623639
+      },
+      "tags": {
+        "addr:housenumber": "16",
+        "addr:street": "вулиця Цетнерівка",
+        "building": "residential",
+        "image": "https://photos.app.goo.gl/7hZZskM2js5GCqrW9",
+        "mapillary": "193390849294632",
+        "name": "Пластиліновий будиночок",
+        "source": "bing",
+        "tourism": "attraction",
+        "website": "http://romanphotographer.blogspot.com/2015/07/kazkovyj-budynochok-lvova.html"
+      }
+    },
+    {
+      "type": "way",
+      "id": 170023137,
+      "center": {
+        "lat": 49.8379413,
+        "lon": 24.0268684
+      },
+      "tags": {
+        "addr:housenumber": "15",
+        "addr:street": "вулиця Миколая Коперника",
+        "building": "public",
+        "building:levels": "2",
+        "castle_type": "palace",
+        "historic": "castle",
+        "image": "https://photos.app.goo.gl/B6YHHYEbm78HBYNu6",
+        "name": "Палац Потоцьких",
+        "name:be": "Палац Патоцкіх",
+        "name:de": "Potocki-Palast",
+        "name:en": "Potocki Palace",
+        "name:pl": "Pałac Potockich",
+        "name:ru": "Дворец Потоцких",
+        "name:uk": "Палац Потоцьких",
+        "opening_hours": "Su, Tu 12:00-18:00; Mo, We-Sa 11:00-18:00",
+        "source": "Bing",
+        "start_date": "1880",
+        "tourism": "museum",
+        "wikidata": "Q1576016",
+        "wikipedia": "uk:Палац Потоцьких (Львів)"
+      }
+    },
+    {
+      "type": "way",
+      "id": 170074327,
+      "center": {
+        "lat": 49.8359703,
+        "lon": 24.0656574
+      },
+      "tags": {
+        "building": "yes",
+        "historic": "memorial",
+        "image": "https://photos.app.goo.gl/V8EEgf3toVaNopCL6",
+        "mapillary": "1178148089272816",
+        "memorial": "statue",
+        "name": "Бартошу Ґловацькому",
+        "name:pl": "Bartoszowi Głowackiemu",
+        "name:uk": "Пам'ятник Гловацькому"
+      }
+    },
+    {
+      "type": "way",
+      "id": 170662264,
+      "center": {
+        "lat": 49.8434501,
+        "lon": 24.0425302
+      },
+      "tags": {
+        "building": "yes",
+        "building:levels": "2",
+        "name": "Музей національно-визвольної боротьби",
+        "name:pl": "Muzeum Walki Narodowo-Wyzwoleńczej",
+        "name:ru": "Музей национально-освободительной борьбы",
+        "name:uk": "Музей національно-визвольної боротьби",
+        "source": "bing",
+        "tourism": "museum",
+        "website": "https://www.lhm.lviv.ua/ekspozyciyi/muzey_vyzvolnoyi_borotby_ukrayiny.html"
+      }
+    },
+    {
+      "type": "way",
+      "id": 173804860,
+      "center": {
+        "lat": 49.8388533,
+        "lon": 24.0403715
+      },
+      "tags": {
+        "historic": "memorial",
+        "name": "Палац Сєменських-Левицьких",
+        "name:uk": "Палац Сєменських-Левицьких",
+        "tourism": "attraction",
+        "wikidata": "Q4155899",
+        "wikipedia": "uk:Палац Сєменських-Левицьких"
+      }
+    },
+    {
+      "type": "way",
+      "id": 178927725,
+      "center": {
+        "lat": 49.8287834,
+        "lon": 24.0351255
+      },
+      "tags": {
+        "addr:housenumber": "7",
+        "addr:postcode": "79011",
+        "addr:street": "вулиця Станіслава Людкевича",
+        "building": "yes",
+        "building:levels": "2",
+        "check_date": "2024-04-14",
+        "fee": "yes",
+        "name": "Меморіальний музей С. Людкевича",
+        "name:uk": "Меморіальний музей С. Людкевича",
+        "tourism": "museum",
+        "website": "https://www.salomeamuseum.lviv.ua/",
+        "wikidata": "Q56367420",
+        "wikipedia": "uk:Меморіальний музей Станіслава Людкевича"
+      }
+    },
+    {
+      "type": "way",
+      "id": 181771854,
+      "center": {
+        "lat": 49.8225168,
+        "lon": 24.0309541
+      },
+      "tags": {
+        "addr:housenumber": "154",
+        "addr:street": "вулиця Івана Франка",
+        "building": "yes",
+        "name": "Музей Михайла Грушевського",
+        "name:en": "State memorial museum of Mykhailo Hrushevs'kyi in Lviv",
+        "name:uk": "Музей Михайла Грушевського",
+        "official_name": "Державний меморіальний музей Михайла Грушевського у Львові",
+        "tourism": "museum",
+        "wikidata": "Q12100446"
+      }
+    },
+    {
+      "type": "way",
+      "id": 232434409,
+      "center": {
+        "lat": 49.8392919,
+        "lon": 24.0349113
+      },
+      "tags": {
+        "building": "yes",
+        "historic": "rotunda",
+        "name": "Ротонда над колодцем",
+        "name:en": "Rotunda over the well",
+        "name:uk": "Ротонда над колодязем",
+        "start_date": "1761",
+        "tourism": "attraction"
+      }
+    },
+    {
+      "type": "way",
+      "id": 236900750,
+      "center": {
+        "lat": 49.8223252,
+        "lon": 24.0316913
+      },
+      "tags": {
+        "addr:housenumber": "152",
+        "addr:street": "вулиця Івана Франка",
+        "building": "yes",
+        "building:levels": "2",
+        "name": "Музей Івана Франка",
+        "name:ru": "Львовский национальный литературно - мемориальный музей Ивана Франко",
+        "name:uk": "Музей Івана Франка",
+        "official_name": "Львівський національний літературно- меморіальний музей Івана Франка",
+        "opening_hours": "10:00-16:00; Tu off",
+        "start_date": "1902",
+        "tourism": "museum",
+        "wikidata": "Q12119146"
+      }
+    },
+    {
+      "type": "way",
+      "id": 237004969,
+      "center": {
+        "lat": 49.82164,
+        "lon": 24.0370662
+      },
+      "tags": {
+        "addr:housenumber": "56",
+        "addr:postcode": "79011",
+        "addr:street": "вулиця Юрія Мушака",
+        "building": "commercial",
+        "building:levels": "2",
+        "tourism": "museum"
+      }
+    },
+    {
+      "type": "way",
+      "id": 252955805,
+      "center": {
+        "lat": 49.8558933,
+        "lon": 24.0458264
+      },
+      "tags": {
+        "addr:housenumber": "124",
+        "addr:postcode": "79024",
+        "addr:street": "вулиця Богдана Хмельницького",
+        "building": "yes",
+        "start_date": "1900",
+        "tourism": "gallery",
+        "wikidata": "Q123494199",
+        "wikipedia": "uk:Фабрика повидла"
+      }
+    },
+    {
+      "type": "way",
+      "id": 257241256,
+      "center": {
+        "lat": 49.8539921,
+        "lon": 23.9962128
+      },
+      "tags": {
+        "historic": "memorial",
+        "name": "Польський військовий меморіал",
+        "name:pl": "Memoriał Obrońców Lwowa",
+        "name:uk": "Польський військовий меморіал"
+      }
+    },
+    {
+      "type": "way",
+      "id": 265257287,
+      "center": {
+        "lat": 49.8230387,
+        "lon": 23.9944055
+      },
+      "tags": {
+        "addr:housenumber": "28",
+        "addr:postcode": "79057",
+        "addr:street": "вулиця Івана Труша",
+        "building": "yes",
+        "building:levels": "2",
+        "name": "Художньо-меморіальний музей І.І.Труша",
+        "name:uk": "Художньо-меморіальний музей І.І.Труша",
+        "tourism": "museum"
+      }
+    },
+    {
+      "type": "way",
+      "id": 364226835,
+      "center": {
+        "lat": 49.8430233,
+        "lon": 24.0638548
+      },
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "church",
+        "description": "Церква Св. Михайла з села Тисовець, Сколівського району, Львівської області, 1863 р.",
+        "description:en": "Church of Archangel Michael from Tysovets village, Skole district, Lviv region, 1863.",
+        "historic": "church",
+        "material": "wood",
+        "name": "Церква Св. Михайла, с. Тисовець, 1863",
+        "name:en": "Church of Archangel Michael, Tysovets village, 1863",
+        "name:uk": "Церква Св. Михайла, с. Тисовець, 1863",
+        "ref": "6",
+        "religion": "christian",
+        "website": "https://lvivskansen.org/archive/czerkva-sv-myhajla-1863r-z-s-tysovecz-skoli/"
+      }
+    },
+    {
+      "type": "way",
+      "id": 364227620,
+      "center": {
+        "lat": 49.8438328,
+        "lon": 24.0660632
+      },
+      "tags": {
+        "addr:housenumber": "1",
+        "addr:street": "вулиця Чернеча Гора",
+        "amenity": "place_of_worship",
+        "building": "church",
+        "contact:email": "studionlviv1927@gmail.com",
+        "contact:phone": "+380 67 989 7275",
+        "denomination": "ukrainian_greek_catholic",
+        "description": "Церква Премудрості Божої з села Кривка, Турківського району, Львівської області, 1763 р.",
+        "description:en": "Church of the Wisdom of God from Kryvka village, Turka district, Lviv region, 1763.",
+        "historic": "church",
+        "material": "wood",
+        "name": "Церква Премудрості Божої, с. Кривка, 1763",
+        "name:en": "Church of the Wisdom of God, Kryvka village, 1763",
+        "name:pl": "Kościół Mądrości Bożej",
+        "name:uk": "Церква Премудрості Божої, с. Кривка, 1763",
+        "ref": "17",
+        "religion": "christian",
+        "website": "https://lvivskansen.org/archive/czerkva-premudrosti-bozhoyi-1763r-z-s-kryvka/"
+      }
+    },
+    {
+      "type": "way",
+      "id": 364239098,
+      "center": {
+        "lat": 49.8456183,
+        "lon": 24.0635538
+      },
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "church",
+        "description": "Церква Св. Миколая з села Соколів, Бучацького району, Тернопольської області, 1773 р.",
+        "description:en": "Church of St. Nicolas from Sokoliv village, Buchach district, Ternopil region, 1773.",
+        "historic": "church",
+        "material": "wood",
+        "name": "Церква Св. Миколая, с. Соколів, 1773",
+        "name:en": "Church of St. Nicolas, Sokoliv village, 1773",
+        "name:uk": "Церква Св. Миколая, с. Соколів, 1773",
+        "ref": "101",
+        "religion": "christian",
+        "website": "https://lvivskansen.org/archive/czerkva-sv-mykolaya-1773-r-z-s-sokoliv-buchacz/"
+      }
+    },
+    {
+      "type": "way",
+      "id": 364239109,
+      "center": {
+        "lat": 49.8464276,
+        "lon": 24.0646367
+      },
+      "tags": {
+        "alt_name": "Троїцька церква",
+        "amenity": "place_of_worship",
+        "building": "church",
+        "description": "Церква Св. Трійці 1774 р. з села Клокучка, передмістя Чернівців.",
+        "description:en": "Church of Holy Trinity from Klokuchka village, suburb of Chernivtsi, 1774",
+        "historic": "church",
+        "material": "wood",
+        "name": "Церква Св. Трійці, с. Клокучка, 1774",
+        "name:en": "Church of Holy Trinity, Klokuchka village, 1774",
+        "name:uk": "Церква Св. Трійці, с. Клокучка, 1774",
+        "ref": "82",
+        "religion": "christian",
+        "start_date": "1774",
+        "website": "https://lvivskansen.org/archive/czerkva-sv-trijczi-1774-r-z-s-klokuchka-peredm/"
+      }
+    },
+    {
+      "type": "way",
+      "id": 404994620,
+      "center": {
+        "lat": 49.8536575,
+        "lon": 23.9958206
+      },
+      "tags": {
+        "barrier": "fence",
+        "historic": "memorial",
+        "image": "https://photos.app.goo.gl/HBUCXHdziJXuqz1S9",
+        "name": "Меморіал Українським Січовим стрільцям та воїнам УГА",
+        "name:uk": "Меморіал Українським Січовим стрільцям та воїнам УГА",
+        "religion": "christian"
+      }
+    },
+    {
+      "type": "way",
+      "id": 445339551,
+      "center": {
+        "lat": 49.848173,
+        "lon": 24.0392396
+      },
+      "tags": {
+        "access": "no",
+        "barrier": "fence",
+        "fence_type": "metal",
+        "tourism": "viewpoint"
+      }
+    },
+    {
+      "type": "way",
+      "id": 462638371,
+      "center": {
+        "lat": 49.8392924,
+        "lon": 24.0349126
+      },
+      "tags": {
+        "historic": "water_well",
+        "man_made": "water_well",
+        "start_date": "1620",
+        "tourism": "attraction",
+        "wikipedia": "uk:Костел і монастир бернардинів (Львів)#Криниця"
+      }
+    },
+    {
+      "type": "way",
+      "id": 468714227,
+      "center": {
+        "lat": 49.836124,
+        "lon": 24.0059275
+      },
+      "tags": {
+        "architect": "Михайло Федик",
+        "building": "yes",
+        "building:colour": "#732516",
+        "description": "Тріумфальна арка на 4 колонах",
+        "height": "30",
+        "historic": "monument",
+        "image": "https://photos.app.goo.gl/UsRNFMFogc8ZyTWj7",
+        "mapillary": "X3Vs_vKK6SJsvjsMznp3nw",
+        "min_height": "26",
+        "name": "Стела української державності",
+        "name:uk": "Стела української державності",
+        "roof:colour": "#732516",
+        "roof:shape": "flat"
+      }
+    },
+    {
+      "type": "way",
+      "id": 614585746,
+      "center": {
+        "lat": 49.8342064,
+        "lon": 24.0624417
+      },
+      "tags": {
+        "barrier": "fence",
+        "image": "https://photos.app.goo.gl/SSsGpHSGCgjgsGoU6",
+        "mapillary": "861617184388516",
+        "tourism": "attraction",
+        "website": "http://romanphotographer.blogspot.com/2015/07/kazkovyj-budynochok-lvova.html"
+      }
+    },
+    {
+      "type": "way",
+      "id": 629186179,
+      "center": {
+        "lat": 49.8366387,
+        "lon": 23.9963848
+      },
+      "tags": {
+        "historic": "memorial",
+        "inscription": "Героям залізничникам полеглим за волю і незалежність України",
+        "memorial": "stele",
+        "name": "Героям залізничникам",
+        "name:uk": "Героям залізничникам"
+      }
+    },
+    {
+      "type": "way",
+      "id": 683613329,
+      "center": {
+        "lat": 49.8418106,
+        "lon": 24.0313706
+      },
+      "tags": {
+        "addr:housenumber": "1",
+        "addr:street": "площа Ринок",
+        "building": "public",
+        "building:colour": "#C8C3BF",
+        "height": "65",
+        "historic": "tower",
+        "name": "Вежа Ратуші",
+        "name:uk": "Вежа Ратуші",
+        "tourism": "attraction",
+        "wheelchair": "no"
+      }
+    },
+    {
+      "type": "way",
+      "id": 694021947,
+      "center": {
+        "lat": 49.8278234,
+        "lon": 24.0284891
+      },
+      "tags": {
+        "attraction": "big_wheel",
+        "tourism": "attraction"
+      }
+    },
+    {
+      "type": "way",
+      "id": 702560350,
+      "center": {
+        "lat": 49.8361463,
+        "lon": 23.9948705
+      },
+      "tags": {
+        "fee": "no",
+        "name": "Виставка рухомого складу",
+        "name:uk": "Виставка рухомого складу",
+        "opening_hours": "24/7",
+        "operator": "Укрзалізниця",
+        "tourism": "museum"
+      }
+    },
+    {
+      "type": "way",
+      "id": 892661847,
+      "center": {
+        "lat": 49.8305452,
+        "lon": 24.0786076
+      },
+      "tags": {
+        "access": "yes",
+        "building": "no",
+        "disused:military": "trench",
+        "historic": "fort",
+        "name": "Австрійський форт",
+        "name:uk": "Австрійський форт",
+        "tourism": "attraction"
+      }
+    },
+    {
+      "type": "way",
+      "id": 987794107,
+      "center": {
+        "lat": 49.8415098,
+        "lon": 24.0351008
+      },
+      "tags": {
+        "building": "yes",
+        "man_made": "tower",
+        "name": "Рештки вежі токарів",
+        "name:uk": "Рештки вежі токарів",
+        "tourism": "attraction",
+        "tower:type": "defensive",
+        "wikidata": "Q12134978",
+        "wikipedia": "uk:Оборонні мури Львова"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1152983465,
+      "center": {
+        "lat": 49.8750745,
+        "lon": 24.0449849
+      },
+      "tags": {
+        "building": "yes",
+        "building:levels": "2",
+        "castle_type": "palace",
+        "historic": "castle",
+        "name": "Палац Никоровичів",
+        "wikidata": "Q131554340"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1279202373,
+      "center": {
+        "lat": 49.8513545,
+        "lon": 24.0223413
+      },
+      "tags": {
+        "building": "yes",
+        "tourism": "museum"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1279202374,
+      "center": {
+        "lat": 49.8514127,
+        "lon": 24.0218694
+      },
+      "tags": {
+        "building": "yes",
+        "tourism": "museum"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1279202375,
+      "center": {
+        "lat": 49.8514741,
+        "lon": 24.0212087
+      },
+      "tags": {
+        "building": "yes",
+        "tourism": "museum"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1303769035,
+      "center": {
+        "lat": 49.8352265,
+        "lon": 24.0538613
+      },
+      "tags": {
+        "description": "У 2007 році у північно-західній частині кладовища (між полем № 86 та Личаківським військовим кладовищем) розпочали будівництво Стіни пам'яті УПА з криптами для здійснення поховань борців за волю України зі встановленням відповідних меморіальних знаків.",
+        "historic": "memorial",
+        "inscription": "Невідомий воїн Української Повстанської Армії",
+        "material": "granite",
+        "memorial": "war_memorial",
+        "name": "\"Стіна Пам'яті\"",
+        "name:pl": "Ściana pamięci"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1303769036,
+      "center": {
+        "lat": 49.8334247,
+        "lon": 24.0522324
+      },
+      "tags": {
+        "description": "Поховання визначних діячів української політики,культури,борців за волю України та Героїв Небесної Сотні",
+        "historic": "memorial",
+        "name": "Поле Почесних поховань №67",
+        "start_date": "1991",
+        "wikipedia": "uk:Личаківський цвинтар#Поле почесних поховань"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1350045656,
+      "center": {
+        "lat": 49.8273399,
+        "lon": 24.0788637
+      },
+      "tags": {
+        "access": "yes",
+        "disused:military": "trench",
+        "historic": "fort",
+        "tourism": "attraction"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1377256616,
+      "center": {
+        "lat": 49.8444563,
+        "lon": 24.0661681
+      },
+      "tags": {
+        "attraction": "animal",
+        "tourism": "attraction"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1452860532,
+      "center": {
+        "lat": 49.8326112,
+        "lon": 24.0660977
+      },
+      "tags": {
+        "historic": "memorial",
+        "image": "https://photos.app.goo.gl/Asg6DxkVEEbMouFm7"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1452860533,
+      "center": {
+        "lat": 49.8327468,
+        "lon": 24.0662349
+      },
+      "tags": {
+        "historic": "memorial",
+        "image": "https://photos.app.goo.gl/z8BJNu8NNCeE9mAE8"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 254623,
+      "center": {
+        "lat": 49.8431295,
+        "lon": 24.028081
+      },
+      "tags": {
+        "addr:housenumber": "20",
+        "addr:street": "проспект Свободи",
+        "building": "yes",
+        "building:levels": "4",
+        "name": "Національний музей у Львові",
+        "name:be": "Нацыянальны музей у Львове",
+        "name:de": "Nationalmuseum Lemberg",
+        "name:en": "Lviv National Museum",
+        "name:it": "Museo nazionale di Leopoli",
+        "name:pl": "Muzeum Narodowe we Lwowie",
+        "name:ru": "Национальный музей во Львове имени Андрея Шептицкого",
+        "name:uk": "Національний музей у Львові",
+        "start_date": "1894",
+        "tourism": "museum",
+        "type": "multipolygon",
+        "wikidata": "Q2037262",
+        "wikipedia": "uk:Національний музей у Львові"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 1582525,
+      "center": {
+        "lat": 49.8432385,
+        "lon": 24.033934
+      },
+      "tags": {
+        "addr:housenumber": "35",
+        "addr:postcode": "79008",
+        "addr:street": "Вірменська вулиця",
+        "building": "yes",
+        "building:levels": "3",
+        "name": "Львівський музей історії релігії",
+        "name:be": "Львоўскі музей гісторыі рэлігіі",
+        "name:de": "Lemberger Museum für Religionsgeschichte",
+        "name:en": "Lviv Museum of the History of Religion",
+        "name:pl": "Lwowskie Muzeum Historii Religii",
+        "name:uk": "Львівський музей історії релігії",
+        "start_date": "1600",
+        "tourism": "museum",
+        "type": "multipolygon",
+        "website": "https://www.museum.lviv.ua/",
+        "wikidata": "Q4306348",
+        "wikipedia": "uk:Львівський музей історії релігії"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 1768173,
+      "center": {
+        "lat": 49.8323951,
+        "lon": 24.0555136
+      },
+      "tags": {
+        "alt_name:de": "Lytschakiwski-Friedhof",
+        "boundary": "protected_area",
+        "historic": "memorial",
+        "landuse": "cemetery",
+        "name": "Личаківський цвинтар",
+        "name:be": "Лычакіўскія могілкі",
+        "name:de": "Lützenhofer Friedhof",
+        "name:en": "Lychakiv Cemetery",
+        "name:pl": "Cmentarz Łyczakowski",
+        "name:uk": "Личаківський цвинтар",
+        "protect_class": "5",
+        "start_date": "1786",
+        "type": "multipolygon",
+        "website": "https://lviv-lychakiv.com.ua",
+        "wheelchair": "yes",
+        "wikidata": "Q1316721",
+        "wikipedia": "uk:Личаківський цвинтар"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 2021187,
+      "center": {
+        "lat": 49.8425903,
+        "lon": 24.0293291
+      },
+      "tags": {
+        "addr:housenumber": "18",
+        "addr:postcode": "79008",
+        "addr:street": "Театральна вулиця",
+        "building": "public",
+        "building:levels": "3",
+        "contact:email": "office@smnh.org",
+        "contact:phone": "+380 32 235 6917",
+        "contact:website": "http://www.smnh.org/ua/",
+        "museum": "nature",
+        "name": "Львівський Державний Природознавчий Музей",
+        "name:be": "Львоўскі дзяржаўны краязнаўчы музей",
+        "name:en": "Museum of Natural History",
+        "name:pl": "Muzeum Historii Naturalnej",
+        "name:ru": "Львовский Государственный Природоведческий Музей",
+        "name:uk": "Львівський Державний Природознавчий Музей",
+        "opening_hours": "We-Su 11:00-18:00",
+        "recycling:batteries": "yes",
+        "start_date": "1830",
+        "tourism": "museum",
+        "type": "multipolygon",
+        "wikidata": "Q4155883",
+        "wikipedia": "uk:Державний природознавчий музей НАН України"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 6116501,
+      "center": {
+        "lat": 49.8249852,
+        "lon": 24.0195631
+      },
+      "tags": {
+        "building": "yes",
+        "building:levels": "2",
+        "name": "Музей історії Академії",
+        "name:uk": "Музей історії Академії",
+        "official_name": "Музей історії Академії сухопутних військ ім. гетьмана Петра Сагайдачного",
+        "tourism": "museum",
+        "type": "multipolygon"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 8706513,
+      "center": {
+        "lat": 49.8422423,
+        "lon": 24.0345815
+      },
+      "tags": {
+        "building": "tower",
+        "building:part": "yes",
+        "height": "66",
+        "historic": "tower",
+        "image": "https://photos.app.goo.gl/sz4Y8p3UPVV6Goyw9",
+        "man_made": "tower",
+        "name": "Вежа Корнякта",
+        "name:be": "Вежа Карнякта",
+        "name:en": "Korniakt Tower",
+        "name:pl": "Wieża Korniakta",
+        "name:uk": "Вежа Корнякта",
+        "tourism": "attraction",
+        "tower:type": "bell_tower",
+        "type": "multipolygon",
+        "wikidata": "Q4080258",
+        "wikipedia": "uk:Вежа Корнякта",
+        "wikipedia:uk": "Вежа_Корнякта"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 8706515,
+      "center": {
+        "lat": 49.8429901,
+        "lon": 24.0338831
+      },
+      "tags": {
+        "building": "yes",
+        "building:levels": "3",
+        "building:part": "yes",
+        "name": "Музей Історії та Релігії",
+        "name:be": "Музей гісторыі рэлігіі",
+        "name:en": "Lviv Museum Of The History Of Religion",
+        "name:ja": "リヴィウ宗教歴史博物館",
+        "name:pl": "Muzeum Historii Religii",
+        "name:tr": "Dinler tarihi muzesi",
+        "name:uk": "Музей Історії та Релігії",
+        "tourism": "museum",
+        "type": "multipolygon"
+      }
+    }
+  ]
+}
