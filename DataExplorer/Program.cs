@@ -1,4 +1,5 @@
 ﻿using System.Text.Json;
+using DataExplorer;
 
 string json = File.ReadAllText("data/lviv_raw.json");
 var options = new JsonSerializerOptions {PropertyNameCaseInsensitive =  true};
@@ -40,7 +41,40 @@ foreach (var group in data.Elements
 {
     Console.WriteLine($"{group.Key}: {group.Count()}");
 }
-    
+
+Console.WriteLine("Види меморіалів: ");
+foreach (var group in data.Elements
+             .Where(e => e.Tags.ContainsKey("historic") &&  e.Tags["historic"] == "memorial")
+             .GroupBy(e => e.Tags.GetValueOrDefault("memorial", "не вказано")))
+{
+    Console.WriteLine($"{group.Key}: {group.Count()}");
+}
+
+string[] excluded = { "plaque", "stone", "grave", "cross" };
+
+var cleaned = data.Elements
+    .Where(e => e.Tags.ContainsKey("name") && !excluded.Contains(e.Tags.GetValueOrDefault("memorial", "")))
+    .ToList();
+
+Console.WriteLine($"Після очищення: {cleaned.Count}");
+
+List<Place> places = cleaned
+    .Select(e => new Place
+    {
+        Id = e.Id,
+        Name = e.Tags["name"],
+        Category = e.Tags.GetValueOrDefault("tourism" ) 
+                   ?? e.Tags.GetValueOrDefault("historic") 
+                   ?? "",
+        City = "Lviv",
+        Latitude = e.Lat,
+        Longitude = e.Lon,
+        OpeningHours = e.Tags.GetValueOrDefault("opening_hours")
+    })
+    .ToList();
+
+Console.WriteLine($"Кількість місць: {places.Count}");
+Console.WriteLine($"Без категорії: {places.Count(p => string.IsNullOrEmpty(p.Category))}");
 public class OsmResponse
 {
     public List<OsmElement> Elements { get; set; } = new();
